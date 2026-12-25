@@ -24,7 +24,8 @@ Load the linked skill for the closest task. The right column names future specia
 | --- | --- | --- |
 | Decide whether a file, field, attachment or reused detail is CUI, FCI, proprietary or public | [is-this-cui](../is-this-cui/SKILL.md) for each item. Record marking discrepancies separately. | `cui-marking-check`, `cui-re-use-triage` |
 | Determine whether a part or its data is subject to ITAR or EAR and identify a USML entry or ECCN | [export-classification](../export-classification/SKILL.md) for the classification memo. Identify who can resolve pending questions. | — |
-| Review support access, foreign persons, deemed exports, hosting locations or encryption for controlled data | [export-control-overlay](../export-control-overlay/SKILL.md) with the classification memo. Record unresolved hosting or module questions. | `gcc-high-decision`, `fips-crypto-scoping` |
+| Review support access, foreign persons, deemed exports, hosting locations or encryption for controlled data | [export-control-overlay](../export-control-overlay/SKILL.md) with the classification memo. Record unresolved access or module questions. | `fips-crypto-scoping` |
+| Decide whether a contract, export restriction or workflow requires GCC High or another hosting option | [gcc-high-decision](../gcc-high-decision/SKILL.md) to compare offerings, terms and operating cost. | — |
 | Map CUI flows and the assessment boundary | [poamslayer-cli](../poamslayer-cli/SKILL.md) for scope guidance, dependency records and flow previews. | — |
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Compare an enclave against the existing scope | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) to compare boundaries and test retained copies and alternate routes. | — |

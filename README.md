@@ -34,6 +34,7 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 | [mock-assessment](skills/mock-assessment/SKILL.md) | Samples objectives, pairs evidence and retests readiness findings. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Compares CUI boundaries and tests whether excluded systems still have access or copies. |
 | [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
+| [gcc-high-decision](skills/gcc-high-decision/SKILL.md) | Compares hosting options against contract, export, collaboration and staffing requirements. |
 
 The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh all three files here together and rerun validation. This repository carries a distribution copy.
 
@@ -48,7 +49,6 @@ These standalone skills are planned.
 
 | Area | Planned skill | Question to answer |
 | --- | --- | --- |
-| Architecture | `gcc-high-decision` | Which contractual and access requirements drive the hosting choice? |
 | Architecture | `fips-crypto-scoping` | Where is validated cryptography required, and which module evidence applies? |
 | CUI | `cui-marking-check` | Do the markings match the recorded determination? |
 | CUI | `cui-re-use-triage` | Which downstream documents need an item-by-item review? |
@@ -68,6 +68,7 @@ skills/
   export-control-overlay/      Access and handling review
   mock-assessment/             Readiness sampling and retest
   esp-and-msp-scoping/         Provider scope and responsibilities
+  gcc-high-decision/           Hosting and tenant selection
   enclave-or-enterprise-decision/  CUI boundary comparison
 ```
 

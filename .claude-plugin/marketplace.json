@@ -7,7 +7,7 @@
     {
       "name": "poamslayer",
       "source": "./",
-      "description": "CMMC mock assessments, enclave decisions, provider scoping, CUI determinations, ITAR and EAR classification and access review."
+      "description": "CMMC mock assessments, enclave decisions, provider scoping, GCC High decisions, CUI determinations, ITAR and EAR classification and access review."
     }
   ]
 }
