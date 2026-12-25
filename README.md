@@ -14,7 +14,7 @@ npx skills add "$HOME/skills" --list
 npx skills add "$HOME/skills"
 ```
 
-Install all five together to keep the cross-skill links available. For a manual installation, copy the five directories under `skills/` into your agent's skill directory as siblings, retaining their subdirectories. Check for existing copies before replacing anything.
+Install all skills together to keep the cross-skill links available. For a manual installation, copy the skill directories under `skills/` into your agent's skill directory as siblings, retaining their subdirectories. Check for existing copies before replacing anything.
 
 For Claude Code, run `/plugin marketplace add /absolute/path/to/skills` with your local path, then `/plugin install poamslayer@poamslayer`.
 
@@ -31,6 +31,8 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
 | [export-control-overlay](skills/export-control-overlay/SKILL.md) | Applies a classification to a proposed access, handling or hosting arrangement. |
+| [mock-assessment](skills/mock-assessment/SKILL.md) | Samples objectives, pairs evidence and retests readiness findings. |
+| [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Compares CUI boundaries and tests whether excluded systems still have access or copies. |
 
 The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh all three files here together and rerun validation. This repository carries a distribution copy.
 
@@ -41,7 +43,7 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 
 ## Roadmap
 
-These are planned standalone skills. The playbooks linked below are available today inside `poamslayer-cli`.
+These standalone skills are planned.
 
 | Area | Planned skill | Question to answer |
 | --- | --- | --- |
@@ -50,8 +52,6 @@ These are planned standalone skills. The playbooks linked below are available to
 | Architecture | `fips-crypto-scoping` | Where is validated cryptography required, and which module evidence applies? |
 | CUI | `cui-marking-check` | Do the markings match the recorded determination? |
 | CUI | `cui-re-use-triage` | Which downstream documents need an item-by-item review? |
-| Assessment | `mock-assessment` | What should the assessor sample and retest? See the [sampling playbook](skills/poamslayer-cli/mock-assessment.md). |
-| Assessment | `enclave-or-enterprise-decision` | Which changes actually reduce scope? See the [simplification playbook](skills/poamslayer-cli/simplification.md). |
 | Assessment | `poam-closeout` | Which items have sufficient retest evidence for closeout? |
 
 ## Repository layout
@@ -66,6 +66,8 @@ skills/
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
   export-control-overlay/      Access and handling review
+  mock-assessment/             Readiness sampling and retest
+  enclave-or-enterprise-decision/  CUI boundary comparison
 ```
 
 ## Validate locally
