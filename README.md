@@ -32,6 +32,7 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
 | [export-control-overlay](skills/export-control-overlay/SKILL.md) | Applies a classification to a proposed access, handling or hosting arrangement. |
+| [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
 | [mock-assessment](skills/mock-assessment/SKILL.md) | Samples objectives, pairs evidence and retests readiness findings. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Compares CUI boundaries and tests whether excluded systems still have access or copies. |
 | [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
@@ -47,12 +48,11 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 
 ## Roadmap
 
-These standalone skills are planned.
+One standalone skill is planned.
 
 | Area | Planned skill | Question to answer |
 | --- | --- | --- |
 | CUI | `cui-re-use-triage` | Which downstream documents need an item-by-item review? |
-| Assessment | `poam-closeout` | Which items have sufficient retest evidence for closeout? |
 
 ## Repository layout
 
@@ -67,6 +67,7 @@ skills/
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
   export-control-overlay/      Access and handling review
+  poam-closeout/               POA&M eligibility and closure verification
   mock-assessment/             Readiness sampling and retest
   esp-and-msp-scoping/         Provider scope and responsibilities
   fips-crypto-scoping/         CUI encryption and module validation
