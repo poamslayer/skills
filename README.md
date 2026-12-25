@@ -28,12 +28,15 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 | --- | --- |
 | [poamslayer](skills/poamslayer/SKILL.md) | Routes a question to the available specialists and identifies any open decisions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
+| [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
 | [export-control-overlay](skills/export-control-overlay/SKILL.md) | Applies a classification to a proposed access, handling or hosting arrangement. |
+| [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
 | [mock-assessment](skills/mock-assessment/SKILL.md) | Samples objectives, pairs evidence and retests readiness findings. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Compares CUI boundaries and tests whether excluded systems still have access or copies. |
 | [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
+| [fips-crypto-scoping](skills/fips-crypto-scoping/SKILL.md) | Maps CUI encryption paths to validated modules and verifies deployed approved-mode evidence. |
 | [gcc-high-decision](skills/gcc-high-decision/SKILL.md) | Compares hosting options against contract, export, collaboration and staffing requirements. |
 
 The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh all three files here together and rerun validation. This repository carries a distribution copy.
@@ -45,14 +48,11 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 
 ## Roadmap
 
-These standalone skills are planned.
+One standalone skill is planned.
 
 | Area | Planned skill | Question to answer |
 | --- | --- | --- |
-| Architecture | `fips-crypto-scoping` | Where is validated cryptography required, and which module evidence applies? |
-| CUI | `cui-marking-check` | Do the markings match the recorded determination? |
 | CUI | `cui-re-use-triage` | Which downstream documents need an item-by-item review? |
-| Assessment | `poam-closeout` | Which items have sufficient retest evidence for closeout? |
 
 ## Repository layout
 
@@ -63,11 +63,14 @@ scripts/                       Validators and regression traces
 skills/
   poamslayer/                  Router and feedback guide
   poamslayer-cli/              CLI instructions and two playbooks
+  cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
   export-control-overlay/      Access and handling review
+  poam-closeout/               POA&M eligibility and closure verification
   mock-assessment/             Readiness sampling and retest
   esp-and-msp-scoping/         Provider scope and responsibilities
+  fips-crypto-scoping/         CUI encryption and module validation
   gcc-high-decision/           Hosting and tenant selection
   enclave-or-enterprise-decision/  CUI boundary comparison
 ```

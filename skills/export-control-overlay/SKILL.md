@@ -5,7 +5,7 @@ description: Work out how ITAR and EAR sit on top of a CUI determination, catch 
 
 # Export control overlay
 
-Review how ITAR or EAR affects handling of technical data, access by foreign nationals and service providers, or a cloud region. Use [is-this-cui](../is-this-cui/SKILL.md) for the CUI determination. Record open marking questions for review and use [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for the provider placement decision. Route classification decisions to the export attorney or engineering review.
+Review how ITAR or EAR affects handling of technical data, access by foreign nationals and service providers, or a cloud region. Use [is-this-cui](../is-this-cui/SKILL.md) for the CUI determination. Once status and any applicable Registry category are settled, use [cui-marking-check](../cui-marking-check/SKILL.md) for marking questions. Use [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for the provider placement decision. Route classification decisions to the export attorney or engineering review.
 
 ## Inputs
 
@@ -56,7 +56,7 @@ Review how ITAR or EAR affects handling of technical data, access by foreign nat
 
    Apply this to what the engagement actually finds, and record each one in the memo:
    - **Storage with no encryption at rest.** Examples are a laptop without BitLocker, and a NAS that encrypts SMB traffic but not the disks. The encrypted-storage rule does not cover it, so everyone who holds access information for it, or who can pick up the device, is a release question.
-   - **Encryption from a module that is not FIPS-validated.** For the export test this is not the end of the question, because the ITAR text also accepts other means at least as strong as AES-128, and the EAR text accepts "other equally or more effective cryptographic means." Record the algorithm, the key length, and who holds the keys, and let the export attorney decide whether it qualifies. Validation does decide 3.13.11 for CUI; record that question for separate review (`fips-crypto-scoping` is planned).
+   - **Encryption from a module that is not FIPS-validated.** For the export test this is not the end of the question, because the ITAR text also accepts other means at least as strong as AES-128, and the EAR text accepts "other equally or more effective cryptographic means." Record the algorithm, the key length, and who holds the keys, and let the export attorney decide whether it qualifies. For 3.13.11, use [fips-crypto-scoping](../fips-crypto-scoping/SKILL.md) to review the deployed module and approved mode on each CUI confidentiality path.
    - **Recovery keys and backup keys.** Whoever holds the BitLocker recovery keys, the backup encryption keys, or the NAS admin credentials holds "access information" under 22 CFR 120.56(b). If an MSP holds them, that MSP's staffing is a release question under this step and step 6. Record where each set of keys is kept and who can reach it.
    - **Lost or stolen devices.** A lost laptop whose data meets the encrypted-storage rule, with keys the finder cannot get, is not a release. A lost laptop without that encryption goes to step 12.
 
