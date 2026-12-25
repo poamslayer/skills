@@ -23,10 +23,10 @@ The method is a state machine, like a firewall rule set: the order is the rule. 
 
 Run it once per item. A drawing, a spreadsheet column, and a whole data type ("our inspection reports") are each one item. Volume does not change an answer: a list of ten thousand uncontrolled part numbers is still uncontrolled, because each item needs its own authority (32 CFR 2002.12(a)). Aggregation is a classification question, settled by the program's security classification guidance, which the contract asks the contractor to watch for and report (DoDI 5200.48 para 5.3.c); it is not a way an uncontrolled item becomes CUI.
 
-**Choose the events; let the script move.** `transitions.json`, next to this file, is the table. Run the events you chose through it, from this skill's folder:
+**Choose the events; let the script move.** `transitions.json`, next to this file, is the table. Run the events you chose through it, from this skill's folder with Node.js 22.12 or later:
 
 ```bash
-python3 is_this_cui.py nonpublic gov clue propose_fci
+node is_this_cui.mjs nonpublic gov clue propose_fci
 ```
 
 It prints each step with its reason and citation, the status to record, and the events the next state accepts. It refuses an event that does not answer the current state, so CUI can be reached only from `authority` or `notice_open`. Choosing the event is the judgment, and the rules below are how to choose it. The script keeps the order and writes the path.
@@ -47,7 +47,7 @@ Outcomes: **Public**, **Proprietary (own)**, **Proprietary (third-party)**, **FC
 
 An outcome is not final for ever. When new evidence arrives (a new marking, a contract modification, a reply that corrects a recorded status), send `reopen` and run the item again from `public`. The record keeps both runs.
 
-`scripts/check_is_this_cui.py` (run on every push by `.github/workflows/ci.yml`) walks every path through `transitions.json`. It fails on a path with an open end, on a path that breaks a guard (CUI reached from anywhere but `authority` or `notice_open`; `authority` reached from anywhere but `designated`), on a worked trace in `scripts/is_this_cui_traces.json` that ends wrong, and when the table above differs from the JSON. To change the method, edit the JSON, paste `is_this_cui.py --table` here, and add a trace.
+`scripts/check-is-this-cui.mjs` (run on every push by `.github/workflows/ci.yml`) walks every path through `transitions.json`. It fails on a path with an open end, on a path that breaks a guard (CUI reached from anywhere but `authority` or `notice_open`; `authority` reached from anywhere but `designated`; `notice_open` reached from anywhere but `notify`), on a worked trace in `scripts/is_this_cui_traces.json` that ends wrong, and when the table above differs from the JSON. To change the method, edit the JSON, paste `node is_this_cui.mjs --table` here, and add a trace.
 
 ### The rules behind each state
 
@@ -164,8 +164,8 @@ Append one entry per item to `scope/cui-determinations.md`, creating it if it do
 
 - Date: <date>
 - Contract or agreement: <id, or "none">
-- Events: <the events in order, as passed to is_this_cui.py>
-- Path: <is_this_cui.py's output, one step per line>
+- Events: <the events in order, as passed to is_this_cui.mjs>
+- Path: <is_this_cui.mjs's output, one step per line>
 - Copy: <Copy A, retained / Copy B, delivered / both / not applicable>
 - Re-used items: <each controlled item carried over and its source, or "none">
 - Authority: <Registry category and citation, or "none found">

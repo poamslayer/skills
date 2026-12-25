@@ -9,6 +9,11 @@ For each item, answer: which regime controls it, at which entry, and is its data
 
 **Why:** The usual mistake reasons backward from the customer: "it's for a defense program, so it's ITAR." The rules reason forward from the item, and most of a job's data drops out before any list is read.
 
+## Entry gate
+
+- **Branch 1 — Prime or customer-supplied design (build-to-print).** If the design authority supplied a written USML category or ECCN, record it with the source and proceed directly to [export-control-overlay](../export-control-overlay/SKILL.md) for handling and access and [is-this-cui](../is-this-cui/SKILL.md) for the CUI determination. If you received only a generic export warning or DFARS 252.225-7048, set aside paperwork such as quotes, invoices, part numbers and schedules that fails the technical data test. Handle drawings and models that pass the test as ITAR pending a reply, record `"pending"`, and send the overlay's written jurisdiction request to the design authority.
+- **Branch 2 — Internally designed or adapted item (you are the design authority).** Follow the full review below: technical data test → USML (22 CFR 120.11) → EAR scope (15 CFR 734.3(b)) → CCL (Supplement No. 4 to 15 CFR Part 774) → specially designed (22 CFR 120.41(a)/(b)) and the delta rule. Get engineering or export counsel to sign off.
+
 **Pattern:**
 - **Classify the data, not the job.** Data takes its status from the article it describes, and each data item in a document can land differently. Hardware is a commodity and never CUI; protect it under the export program, and classify the files it was made from.
 - **Ask "is it technical data?" before "which list?"** Only what is *required* to design, make, operate, repair, or test the article at its controlled level counts (22 CFR 120.33; 15 CFR 772.1). Part numbers, prices, schedules, performance specs, routine test screens, general system descriptions, and public information usually fail. An item that fails cannot be CTI or Export Controlled; stop there for it.
