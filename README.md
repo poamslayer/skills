@@ -20,7 +20,7 @@ For Claude Code, run `/plugin marketplace add /absolute/path/to/poamslayer-skill
 
 For a future direct install when the installer has repository access, use `npx skills add poamslayer/poamslayer-skills`. The repository is private.
 
-The CUI script uses Python 3 and the standard library. The assessment skill requires a separate [POAMSlayer CLI installation](skills/poamslayer-cli/SKILL.md). Check it with `poamslayer --version`.
+The CUI runner and repository validators use Node.js 22.12 or later and require no npm dependencies. The assessment skill requires a separate [POAMSlayer CLI installation](skills/poamslayer-cli/SKILL.md). Check it with `poamslayer --version`.
 
 ## Shipped skills
 
@@ -38,8 +38,6 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 
 - **`poamslayer-cli` (TypeScript, Node.js 22.12+)** owns deterministic lookup data (110 controls, 320 objectives, definitions, scenarios and stack profiles), workspace state (`environment.yaml` and `controls/*.yaml`), mechanical checks and calculations (`check`, SPRS and POA&M gates), and document rendering (`render`). Its `SKILL.md` is the CLI operating manual.
 - **`poamslayer-skills`** owns judgment calls, decision procedures, consulting playbooks, practitioner disagreements and role-specific guidance. Skills use `poamslayer` commands for lookup data and keep that data in the CLI.
-
-The CUI runner (`is_this_cui.py`) is tracked for migration to Node.js so the stack uses one runtime.
 
 ## Roadmap
 
@@ -61,26 +59,24 @@ These are planned standalone skills. The playbooks linked below are available to
 ```text
 .claude-plugin/                Local marketplace and plugin manifests
 .github/workflows/ci.yml       Push and pull request checks
-scripts/                       Validators, test traces and validation dependencies
+scripts/                       Validators and regression traces
 skills/
   poamslayer/                  Router and feedback guide
   poamslayer-cli/              CLI instructions and two playbooks
-  is-this-cui/                 Decision table, Python runner and reference mirrors
+  is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
   export-control-overlay/      Access and handling review
 ```
 
 ## Validate locally
 
-From the repository root with Python 3.12, run the same checks as CI.
+From the repository root with Node.js 22.12 or later, run the same checks as CI.
 
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -r scripts/requirements.txt
-.venv/bin/python scripts/check_skills.py
-.venv/bin/python scripts/check_is_this_cui.py
+node scripts/check-skills.mjs
+node scripts/check-is-this-cui.mjs
 ```
 
-The first check parses YAML frontmatter and follows local Markdown links in the skills and this README. The second walks every decision path, enforces the guards, compares the printed table with the skill and exercises the script with worked traces. To change the decision logic, edit [transitions.json](skills/is-this-cui/transitions.json), refresh the table using `python3 skills/is-this-cui/is_this_cui.py --table`, and add a [regression trace](scripts/is_this_cui_traces.json).
+The first check validates skill YAML frontmatter, local Markdown links, and Claude plugin manifests. The second walks every decision path, enforces the guards, compares the printed table with the skill and exercises the script with worked traces. To change the decision logic, edit [transitions.json](skills/is-this-cui/transitions.json), refresh the table using `node skills/is-this-cui/is_this_cui.mjs --table`, and add a [regression trace](scripts/is_this_cui_traces.json).
 
 These checks cover repository integrity and behavior. Verify current regulatory text, applicable contract terms and the authority for each determination separately.

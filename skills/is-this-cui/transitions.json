@@ -1,5 +1,5 @@
 {
-  "about": "The one source of truth for is-this-cui. SKILL.md's state table, is_this_cui.py, and scripts/check_is_this_cui.py all read this file. Edit it here, then run the check.",
+  "about": "The one source of truth for is-this-cui. The runner is_this_cui.mjs reads this file, and scripts/check-is-this-cui.mjs verifies the graph and the table in SKILL.md. Edit it here, then run the check.",
   "start": "public",
   "states": {
     "public": {
