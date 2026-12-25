@@ -1,0 +1,8 @@
+{
+  "name": "poamslayer",
+  "version": "0.1.0",
+  "description": "Route CMMC scoping, assessment, CUI and export questions to POAMSlayer skills.",
+  "author": { "name": "POAMSlayer" },
+  "repository": "https://github.com/poamslayer/poamslayer-skills",
+  "keywords": ["cmmc", "cui", "itar", "ear", "poamslayer"]
+}

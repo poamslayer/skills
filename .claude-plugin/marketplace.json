@@ -1,0 +1,13 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "poamslayer",
+  "owner": { "name": "POAMSlayer" },
+  "metadata": { "description": "POAMSlayer agent skills for CMMC and export control work." },
+  "plugins": [
+    {
+      "name": "poamslayer",
+      "source": "./",
+      "description": "CMMC assessments, CUI determinations, ITAR and EAR classification and access review."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {"events": [], "status": "undecided"},
+  {"events": ["public"], "status": "Public"},
+  {"events": ["nonpublic", "theirs"], "status": "Proprietary (third-party)"},
+  {"events": ["nonpublic", "reuse", "clean"], "status": "Proprietary (own)"},
+  {"events": ["nonpublic", "gov", "unmarked"], "status": "FCI"},
+  {"events": ["nonpublic", "gov", "marked", "yes"], "status": "CUI"},
+  {"events": ["nonpublic", "reuse", "reuses", "marked", "yes"], "status": "CUI"},
+  {"events": ["nonpublic", "gov", "marked", "no"], "status": "Potentially CUI, notice drafted"},
+  {"events": ["nonpublic", "gov", "clue", "propose_fci"], "status": "Potentially CUI, notice sent"},
+  {"events": ["nonpublic", "gov", "clue", "propose_fci", "silence"], "status": "FCI"},
+  {"events": ["nonpublic", "reuse", "unsure", "propose_cui", "silence"], "status": "CUI"},
+  {"events": ["nonpublic", "reuse", "unsure", "propose_own", "reply_cui"], "status": "CUI"},
+  {"events": ["nonpublic", "gov", "clue", "propose_cui", "reply_theirs"], "status": "Proprietary (third-party)"},
+  {"events": ["public", "reopen", "nonpublic", "ours"], "status": "Proprietary (own)"}
+]
