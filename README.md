@@ -34,6 +34,13 @@ The CUI script uses Python 3 and the standard library. The assessment skill requ
 
 The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh all three files here together and rerun validation. This repository carries a distribution copy.
 
+## CLI vs. Skills boundary
+
+- **`poamslayer-cli` (TypeScript, Node.js 22.12+)** owns deterministic lookup data (110 controls, 320 objectives, definitions, scenarios and stack profiles), workspace state (`environment.yaml` and `controls/*.yaml`), mechanical checks and calculations (`check`, SPRS and POA&M gates), and document rendering (`render`). Its `SKILL.md` is the CLI operating manual.
+- **`poamslayer-skills`** owns judgment calls, decision procedures, consulting playbooks, practitioner disagreements and role-specific guidance. Skills use `poamslayer` commands for lookup data and keep that data in the CLI.
+
+The CUI runner (`is_this_cui.py`) is tracked for migration to Node.js so the stack uses one runtime.
+
 ## Roadmap
 
 These are planned standalone skills. The playbooks linked below are available today inside `poamslayer-cli`.
@@ -46,7 +53,7 @@ These are planned standalone skills. The playbooks linked below are available to
 | CUI | `cui-marking-check` | Do the markings match the recorded determination? |
 | CUI | `cui-re-use-triage` | Which downstream documents need an item-by-item review? |
 | Assessment | `mock-assessment` | What should the assessor sample and retest? See the [sampling playbook](skills/poamslayer-cli/mock-assessment.md). |
-| Assessment | `scope-simplification` | Which changes actually reduce scope? See the [simplification playbook](skills/poamslayer-cli/simplification.md). |
+| Assessment | `enclave-or-enterprise-decision` | Which changes actually reduce scope? See the [simplification playbook](skills/poamslayer-cli/simplification.md). |
 | Assessment | `poam-closeout` | Which items have sufficient retest evidence for closeout? |
 
 ## Repository layout

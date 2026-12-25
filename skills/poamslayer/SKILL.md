@@ -26,7 +26,7 @@ Load the linked skill for the closest task. The right column names future specia
 | Determine whether a part or its data is subject to ITAR or EAR and identify a USML entry or ECCN | [export-classification](../export-classification/SKILL.md) for the classification memo. Identify who can resolve pending questions. | — |
 | Review support access, foreign persons, deemed exports, hosting locations or encryption for controlled data | [export-control-overlay](../export-control-overlay/SKILL.md) with the classification memo. Record unresolved hosting or module questions. | `gcc-high-decision`, `fips-crypto-scoping` |
 | Map CUI flows, service providers and the assessment boundary | [poamslayer-cli](../poamslayer-cli/SKILL.md) for scope guidance, dependency records and flow previews. Check export access separately if applicable. | `esp-and-msp-scoping` |
-| Compare an enclave against the existing scope | [CLI simplification playbook](../poamslayer-cli/simplification.md) to test retained copies and alternate routes | `scope-simplification` |
+| Compare an enclave against the existing scope | [CLI simplification playbook](../poamslayer-cli/simplification.md) to test retained copies and alternate routes | `enclave-or-enterprise-decision` |
 | Sample objectives, test evidence or prepare stakeholder questions | [CLI mock assessment playbook](../poamslayer-cli/mock-assessment.md) for sampling and follow-up | `mock-assessment` |
 | Check findings, draft an SSP or evidence matrix, or prepare POA&M closeout | [poamslayer-cli](../poamslayer-cli/SKILL.md) for checks and rendering. Identify missing retest evidence before recommending closure. | `poam-closeout` |
 
