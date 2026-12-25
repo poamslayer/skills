@@ -7,7 +7,7 @@ description: 'Decide whether a document, a data field, or a whole data type is C
 
 This skill answers one question: is this item CUI, for this company, right now? It is the only skill in this repo that answers it (ADR-0005). Other skills send their items here and record what comes back.
 
-For ITAR or EAR jurisdiction, use [export-classification](../export-classification/SKILL.md). For access to export-controlled data, use [export-control-overlay](../export-control-overlay/SKILL.md). The marking and batch review skills (`cui-marking-check` and `cui-re-use-triage`) are planned. Record marking questions for review and run this skill separately for each reused item.
+For ITAR or EAR jurisdiction, use [export-classification](../export-classification/SKILL.md). For access to export-controlled data, use [export-control-overlay](../export-control-overlay/SKILL.md). After recording the item’s status and any applicable Registry category, use [cui-marking-check](../cui-marking-check/SKILL.md) to review marking discrepancies. Batch review (`cui-re-use-triage`) is planned. Run this skill separately for each reused item.
 
 ## Inputs
 

@@ -28,6 +28,7 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 | --- | --- |
 | [poamslayer](skills/poamslayer/SKILL.md) | Routes a question to the available specialists and identifies any open decisions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
+| [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
 | [export-control-overlay](skills/export-control-overlay/SKILL.md) | Applies a classification to a proposed access, handling or hosting arrangement. |
@@ -50,7 +51,6 @@ These standalone skills are planned.
 
 | Area | Planned skill | Question to answer |
 | --- | --- | --- |
-| CUI | `cui-marking-check` | Do the markings match the recorded determination? |
 | CUI | `cui-re-use-triage` | Which downstream documents need an item-by-item review? |
 | Assessment | `poam-closeout` | Which items have sufficient retest evidence for closeout? |
 
@@ -63,6 +63,7 @@ scripts/                       Validators and regression traces
 skills/
   poamslayer/                  Router and feedback guide
   poamslayer-cli/              CLI instructions and two playbooks
+  cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
   export-control-overlay/      Access and handling review
