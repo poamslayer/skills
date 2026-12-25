@@ -11,7 +11,7 @@ Never include CUI, FCI, drawings, technical data, customer names, CAGE codes, co
 1. Confirm the user wants to report a problem with the skill. Identify the skill, repository file and section.
 2. Draft a title such as `[is-this-cui] Clarify the next event after a notice` and fill in the fields below.
 3. Show the exact title, body and destination to the user. Get explicit approval of this version before posting. Repeat the review after any edits.
-4. Submit the approved text to [POAMSlayer skills issues](https://github.com/poamslayer/poamslayer-skills/issues/new) and return the issue URL. If posting fails, return the sanitized draft.
+4. Submit the approved text to [POAMSlayer skills issues](https://github.com/poamslayer/skills/issues/new) and return the issue URL. If posting fails, return the sanitized draft.
 
 | Field | Include |
 | --- | --- |

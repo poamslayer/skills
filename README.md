@@ -9,16 +9,16 @@ Keep customer workspaces and evidence outside this repository. Use synthetic exa
 Authenticate GitHub CLI with an account that has access. Clone once, then run the installer from the project where the skills should be available. If you already have a checkout, use its path and skip the clone.
 
 ```sh
-gh repo clone poamslayer/poamslayer-skills "$HOME/poamslayer-skills"
-npx skills add "$HOME/poamslayer-skills" --list
-npx skills add "$HOME/poamslayer-skills"
+gh repo clone poamslayer/skills "$HOME/skills"
+npx skills add "$HOME/skills" --list
+npx skills add "$HOME/skills"
 ```
 
 Install all five together to keep the cross-skill links available. For a manual installation, copy the five directories under `skills/` into your agent's skill directory as siblings, retaining their subdirectories. Check for existing copies before replacing anything.
 
-For Claude Code, run `/plugin marketplace add /absolute/path/to/poamslayer-skills` with your local path, then `/plugin install poamslayer@poamslayer`.
+For Claude Code, run `/plugin marketplace add /absolute/path/to/skills` with your local path, then `/plugin install poamslayer@poamslayer`.
 
-For a future direct install when the installer has repository access, use `npx skills add poamslayer/poamslayer-skills`. The repository is private.
+For a future direct install when the installer has repository access, use `npx skills add poamslayer/skills`. The repository is private.
 
 The CUI runner and repository validators use Node.js 22.12 or later and require no npm dependencies. The assessment skill requires a separate [POAMSlayer CLI installation](skills/poamslayer-cli/SKILL.md). Check it with `poamslayer --version`.
 
@@ -37,7 +37,7 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 ## CLI vs. Skills boundary
 
 - **`poamslayer-cli` (TypeScript, Node.js 22.12+)** owns deterministic lookup data (110 controls, 320 objectives, definitions, scenarios and stack profiles), workspace state (`environment.yaml` and `controls/*.yaml`), mechanical checks and calculations (`check`, SPRS and POA&M gates), and document rendering (`render`). Its `SKILL.md` is the CLI operating manual.
-- **`poamslayer-skills`** owns judgment calls, decision procedures, consulting playbooks, practitioner disagreements and role-specific guidance. Skills use `poamslayer` commands for lookup data and keep that data in the CLI.
+- **`poamslayer/skills`** owns judgment calls, decision procedures, consulting playbooks, practitioner disagreements and role-specific guidance. Skills use `poamslayer` commands for lookup data and keep that data in the CLI.
 
 ## Roadmap
 
