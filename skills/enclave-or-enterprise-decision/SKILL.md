@@ -14,7 +14,7 @@ Map how Controlled Unclassified Information (CUI) actually moves today. Compare 
 - Users, job roles and workflow volume, including exceptions, shift coverage, remote access, and delivery deadlines.
 - Current supplier and licensing quotes, migration effort, and available operating staff.
 
-Use [is-this-cui](../is-this-cui/SKILL.md) to resolve disputed data items. Keep pending items and their interim handling visible. Evaluate hosting offers and provider dependencies against the same boundary.
+Use [is-this-cui](../is-this-cui/SKILL.md) to resolve disputed data items. Keep pending items and their interim handling visible. Evaluate hosting offers against the same boundary and use [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider dependencies.
 
 ## Compare the boundaries
 

@@ -5,7 +5,7 @@ description: Work out how ITAR and EAR sit on top of a CUI determination, catch 
 
 # Export control overlay
 
-Review how ITAR or EAR affects handling of technical data, access by foreign nationals and service providers, or a cloud region. Use [is-this-cui](../is-this-cui/SKILL.md) for the CUI determination. Leave marking and provider placement questions open for review. The specialist skills `cui-marking-check` and `esp-and-msp-scoping` are planned. Route classification decisions to the export attorney or engineering review.
+Review how ITAR or EAR affects handling of technical data, access by foreign nationals and service providers, or a cloud region. Use [is-this-cui](../is-this-cui/SKILL.md) for the CUI determination. Record open marking questions for review and use [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for the provider placement decision. Route classification decisions to the export attorney or engineering review.
 
 ## Inputs
 
