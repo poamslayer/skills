@@ -37,10 +37,11 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
 | [export-control-overlay](skills/export-control-overlay/SKILL.md) | Applies a classification to a proposed access, handling or hosting arrangement. |
+| [vulnerability-scanning](skills/vulnerability-scanning/SKILL.md) | Evaluates existing scanning coverage and manual options for uncovered devices. |
 | [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
 | [mock-assessment](skills/mock-assessment/SKILL.md) | Samples objectives, pairs evidence and retests readiness findings. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Weighs enclave savings against the cost of running two systems based on who needs CUI and how they work. |
-| [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Inventories remote user and admin paths by workload and records verified methods. |
+| [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Identifies remote access paths through external networks, including Microsoft 365, VPNs and RMM tools. |
 | [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
 | [fips-crypto-scoping](skills/fips-crypto-scoping/SKILL.md) | Maps CUI encryption paths to validated modules and verifies deployed approved-mode evidence. |
 | [cui-collaboration-platform](skills/cui-collaboration-platform/SKILL.md) | Helps choose Microsoft 365 GCC, GCC High or Google Workspace for CUI. |
@@ -76,9 +77,10 @@ skills/
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
   export-control-overlay/      Access and handling review
+  vulnerability-scanning/      Scanning coverage and tool selection
   poam-closeout/               POA&M eligibility and closure verification
   mock-assessment/             Readiness sampling and retest
-  remote-access-scoping/       Remote access inventory and authorization review
+  remote-access-scoping/       Remote access paths
   esp-and-msp-scoping/         Provider scope and responsibilities
   fips-crypto-scoping/         CUI encryption and module validation
   cui-collaboration-platform/  Email and file sharing for CUI
