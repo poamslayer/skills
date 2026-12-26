@@ -3,7 +3,7 @@ name: poamslayer
 description: >-
   Entry point for CMMC Level 1 or Level 2, NIST SP 800-171, DFARS, CUI vs FCI,
   ITAR or EAR, scoping, asset categorization, provider access, remote access,
-  GCC High, FIPS validation, mock assessments, SSPs and POA&M closeout. Use for
+  Microsoft 365, Google Workspace, FIPS validation, mock assessments, SSPs and POA&M closeout. Use for
   any CMMC or defense-contractor compliance question before jumping to control
   findings or remediation.
 ---
@@ -36,13 +36,14 @@ Load the linked skill for the closest task. The right column names future specia
 | Determine whether a part or its data is subject to ITAR or EAR and identify a USML entry or ECCN | [export-classification](../export-classification/SKILL.md) for the classification memo. Identify who can resolve pending questions. | — |
 | Review support access, foreign persons, deemed exports, hosting locations or encryption for controlled data | [export-control-overlay](../export-control-overlay/SKILL.md) with the classification memo. Record unresolved export access questions. | — |
 | Scope CUI encryption and verify FIPS module evidence | [fips-crypto-scoping](../fips-crypto-scoping/SKILL.md) for module validation and approved mode. | — |
-| Decide whether a contract, export restriction or workflow requires GCC High or another hosting option | [gcc-high-decision](../gcc-high-decision/SKILL.md) to compare offerings, terms and operating cost. | — |
+| Choose an email and file sharing platform for CUI | [cui-collaboration-platform](../cui-collaboration-platform/SKILL.md) | — |
 | Map CUI flows, categorize assets, check findings, or draft an SSP and deliverables | [poamslayer-cli](../poamslayer-cli/SKILL.md) for scope guidance, workspace records, checks and rendering. | — |
 | Draw a CMMC network or assessment boundary diagram in draw.io | [cmmc-boundary-diagram](../cmmc-boundary-diagram/SKILL.md) with [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md) for the five-category color legend. | — |
-| Inventory remote access through VPN, Microsoft 365, RMM or cloud admin consoles | [remote-access-scoping](../remote-access-scoping/SKILL.md) for access paths, privileged sessions and the method register. | — |
+| Inventory remote access through VPN, Microsoft 365, RMM or cloud admin consoles | [remote-access-scoping](../remote-access-scoping/SKILL.md) | — |
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Compare an enclave against the existing scope | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) to compare boundaries and test retained copies and alternate routes. | — |
 | Sample objectives, test evidence or prepare stakeholder questions | [mock-assessment](../mock-assessment/SKILL.md) for sampling, evidence pairing and retest. | — |
+| Decide whether existing vulnerability scanning covers all in-scope devices or another tool is needed | [vulnerability-scanning](../vulnerability-scanning/SKILL.md) | — |
 | Check Conditional Level 2 eligibility or prepare formal POA&M closeout | [poam-closeout](../poam-closeout/SKILL.md) for deadlines, evidence and independent retest. | — |
 
 For example, if an MSP can open a supplier drawing, run the CUI determination on the drawing. If the category depends on export jurisdiction, obtain the classification memo and resume that determination. Use the overlay for support access, then carry the evidence and open questions into the assessment workspace.

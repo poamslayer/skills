@@ -7,7 +7,7 @@
     {
       "name": "poamslayer",
       "source": "./",
-      "description": "CMMC workspace setup, scoping, boundary diagrams, mock assessments, POA&M closeout, enclave decisions, remote access scoping, provider scoping, GCC High decisions, FIPS cryptography scoping, CUI determinations and marking, ITAR and EAR classification and access review."
+      "description": "CMMC workspace setup, scoping, boundary diagrams, mock assessments, POA&M closeout, enclave decisions, remote access scoping, provider scoping, CUI collaboration platform selection, FIPS cryptography scoping, CUI determinations and marking, ITAR and EAR classification and access review."
     }
   ]
 }
