@@ -7,7 +7,7 @@ description: Draw the network diagram of the CMMC Level 2 Assessment Scope in dr
 
 This skill draws one artifact: the network diagram of the CMMC Assessment Scope that the CMMC Level 2 Scoping Guide requires every organization to provide for pre-assessment scoping discussions. It is a zone-based (trust-boundary) architecture diagram, suitable for the SSP or a C3PAO: nested labeled boundaries, every asset colored by its category using [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md), and every boundary crossing labeled with what it carries and how it is protected.
 
-It draws decisions; it does not make them. The category of each asset comes from the record. Use [poamslayer](../poamslayer/SKILL.md) and `poamslayer scope guide` ([poamslayer-cli](../poamslayer-cli/SKILL.md)) to categorize an asset, [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) to place a provider, and [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) alongside `poamslayer findings list` to verify whether a segment is actually separated. This skill is for the network and boundary picture only. For CUI data-flow diagrams derived from workspace `flows`, use `poamslayer render flows`.
+It draws decisions; it does not make them. The category of each asset comes from the record. Use [poamslayer](../poamslayer/SKILL.md) and `poamslayer scope guide` ([poamslayer-cli](../poamslayer-cli/SKILL.md)) to categorize an asset, [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) to place a provider, and `poamslayer scope guide` alongside `poamslayer findings list` to verify whether a segment is actually separated. This skill is for the network and boundary picture only. For CUI data-flow diagrams derived from workspace `flows`, use `poamslayer render flows`.
 
 ## Inputs
 
@@ -107,7 +107,7 @@ Extract:
 - `system zone`: zone membership. Zone names often declare CUI intent.
 - `firewall address` and `addrgrp`: named hosts and their comments (servers, printers, scanners, NAS).
 - `firewall policy`: cross-zone allows. Find specifically:
-  - Any accept from a non-CUI zone into a CUI zone, or the reverse. Each one means the segment cannot be Out-of-Scope; verify logical separation under `poamslayer scope guide` and [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md).
+  - Any accept from a non-CUI zone into a CUI zone, or the reverse. Each one means the segment cannot be Out-of-Scope; verify logical separation under `poamslayer scope guide`.
   - Guest isolation.
   - Overly broad rules (service ALL, setup leftovers).
 - `vpn ipsec phase1` and `phase2`, `user saml`, `user group`: VPN type, IdP (`login.microsoftonline.us` means GCC High), groups, crypto.
