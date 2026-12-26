@@ -12,6 +12,10 @@ description: >-
 
 Start here for CMMC and defense-contractor compliance work. Keep the organization's records in its authorized workspace and use redacted descriptions elsewhere.
 
+## Precondition
+
+Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../setup-poamslayer/SKILL.md) to configure the repository and, if using GitHub Issues, the issue tracker and triage labels. Skip setup for an already configured workspace or a standalone question.
+
 ## How to think before giving advice
 
 - **NIST SP 800-171 Revision 2 is an open-book test.** For a huge chunk of the requirements, as long as the interpretation of the requirement is not too far out of left field, any implementation will probably meet the requirement, as long as there is evidence to back up what the organization claims they are doing. For example, if the System Security Plan claims they limit access to their systems with an Acceptable Use Policy that states users must promise to only use company-owned laptops to access the company Microsoft 365, and they have proof that all users signed this policy, this is acceptable and will probably pass. However, be careful applying this line of thinking to very obvious technical requirements. For example, if the requirement is to have a deny-by-default firewall, there's no negotiating here. The firewall must have a catch-all deny rule at the end of its firewall rules table. Lead with the lowest-friction defensible path that fits how the organization actually works, and call out where a strict assessor might push back instead of defaulting to the most expensive technical rebuild.
@@ -26,7 +30,7 @@ Load the linked skill for the closest task. The right column names future specia
 
 | Task | Use now | Planned specialist |
 | --- | --- | --- |
-| Initialize a POAMSlayer workspace or wire an existing repo so agents use POAMSlayer by default | [setup-poamslayer](../setup-poamslayer/SKILL.md) on explicit setup requests. | — |
+| Initialize a POAMSlayer workspace or wire an existing repo so agents use POAMSlayer by default | [setup-poamslayer](../setup-poamslayer/SKILL.md). | — |
 | Decide whether a file, field, attachment or reused detail is CUI, FCI, proprietary or public | [is-this-cui](../is-this-cui/SKILL.md) for each item. Record marking discrepancies separately. | `cui-re-use-triage` |
 | Review banners, dissemination controls or distribution statements after a CUI determination | [cui-marking-check](../cui-marking-check/SKILL.md) for marking requirements and correction. | — |
 | Determine whether a part or its data is subject to ITAR or EAR and identify a USML entry or ECCN | [export-classification](../export-classification/SKILL.md) for the classification memo. Identify who can resolve pending questions. | — |
