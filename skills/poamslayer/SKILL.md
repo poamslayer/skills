@@ -10,8 +10,6 @@ description: >-
 
 # POAMSlayer
 
-Start here for CMMC and defense-contractor compliance work. Keep the organization's records in its authorized workspace and use redacted descriptions elsewhere.
-
 ## Precondition
 
 Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../setup-poamslayer/SKILL.md) to configure the repository and, if using GitHub Issues, the issue tracker and triage labels. Skip setup for an already configured workspace or a standalone question.
