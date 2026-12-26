@@ -40,7 +40,7 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
 | [mock-assessment](skills/mock-assessment/SKILL.md) | Samples objectives, pairs evidence and retests readiness findings. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Compares CUI boundaries and tests whether excluded systems still have access or copies. |
-| [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Inventories remote user and admin paths by workload and records verified methods. |
+| [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Identifies remote access paths through external networks, including Microsoft 365, VPNs and RMM tools. |
 | [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
 | [fips-crypto-scoping](skills/fips-crypto-scoping/SKILL.md) | Maps CUI encryption paths to validated modules and verifies deployed approved-mode evidence. |
 | [gcc-high-decision](skills/gcc-high-decision/SKILL.md) | Compares hosting options against contract, export, collaboration and staffing requirements. |
@@ -78,7 +78,7 @@ skills/
   export-control-overlay/      Access and handling review
   poam-closeout/               POA&M eligibility and closure verification
   mock-assessment/             Readiness sampling and retest
-  remote-access-scoping/       Remote access inventory and authorization review
+  remote-access-scoping/       Remote access paths
   esp-and-msp-scoping/         Provider scope and responsibilities
   fips-crypto-scoping/         CUI encryption and module validation
   gcc-high-decision/           Hosting and tenant selection
