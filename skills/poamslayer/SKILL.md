@@ -43,6 +43,7 @@ Load the linked skill for the closest task. The right column names future specia
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Compare an enclave against the existing scope | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) to compare boundaries and test retained copies and alternate routes. | — |
 | Sample objectives, test evidence or prepare stakeholder questions | [mock-assessment](../mock-assessment/SKILL.md) for sampling, evidence pairing and retest. | — |
+| Decide whether existing vulnerability scanning covers all in-scope devices or another tool is needed | [vulnerability-scanning](../vulnerability-scanning/SKILL.md) | — |
 | Check Conditional Level 2 eligibility or prepare formal POA&M closeout | [poam-closeout](../poam-closeout/SKILL.md) for deadlines, evidence and independent retest. | — |
 
 For example, if an MSP can open a supplier drawing, run the CUI determination on the drawing. If the category depends on export jurisdiction, obtain the classification memo and resume that determination. Use the overlay for support access, then carry the evidence and open questions into the assessment workspace.
