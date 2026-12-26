@@ -41,7 +41,7 @@ Load the linked skill for the closest task. The right column names future specia
 | Draw a CMMC network or assessment boundary diagram in draw.io | [cmmc-boundary-diagram](../cmmc-boundary-diagram/SKILL.md) with [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md) for the five-category color legend. | — |
 | Inventory remote access through VPN, Microsoft 365, RMM or cloud admin consoles | [remote-access-scoping](../remote-access-scoping/SKILL.md) for access paths, privileged sessions and the method register. | — |
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
-| Compare an enclave against the existing scope | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) to compare boundaries and test retained copies and alternate routes. | — |
+| Decide whether an enclave makes sense for the people and workflows that need CUI | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) | — |
 | Sample objectives, test evidence or prepare stakeholder questions | [mock-assessment](../mock-assessment/SKILL.md) for sampling, evidence pairing and retest. | — |
 | Check Conditional Level 2 eligibility or prepare formal POA&M closeout | [poam-closeout](../poam-closeout/SKILL.md) for deadlines, evidence and independent retest. | — |
 
