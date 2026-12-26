@@ -68,6 +68,8 @@ poamslayer definitions list
 poamslayer definitions search "remote access"
 poamslayer definitions get remote-access
 poamslayer objectives list --level 1
+poamslayer objectives list --pptdf Process --stakeholder HR
+poamslayer objectives list --pptdf Process --odp
 poamslayer objectives search "session lock" --limit 3
 poamslayer objectives get '3.1.12[a]'
 poamslayer objectives get '3.1.10[a]' --guidance
@@ -80,6 +82,7 @@ poamslayer stack inspect --preset m365-gcch
 
 - **Separate quoted source text from editorial guidance.** In `definitions get`, `official_definition.kind` distinguishes official glossary excerpts, requirements, and discussion text from editorial briefs, traps, and questions. Never treat editorial aids or advisory findings as workspace statuses.
 - **Check linked scenarios and terms before deciding applicability.** For example, `3.1.12[a]` links `remote-access` — office attendance alone does not settle remote access applicability; verify cloud routes, home VPNs, and vendor support sessions first.
+- **Pull procedure and ODP objectives to drive discovery questions.** Use `objectives list --pptdf Process` (optionally paired with `--stakeholder`, `--family`, or `--odp`) to list process-driven objectives and required `odp_parameter` values directly from the dataset instead of improvising procedure questions from memory.
 - **Inspect stack coverage, not assumptions.** `stack inspect` accepts `--preset` (`m365-gcch`), `--role` (`E`, `S`, `T`, or `I`), or product names/aliases (Entra ID, Intune, M365 GCC High, Google Workspace, Okta, Defender, Active Directory, Firewall, EDR, SIEM, Policy Pack). A stack match identifies possible mechanisms; substantiate implementation with actual config and evidence.
 
 ## Read output
