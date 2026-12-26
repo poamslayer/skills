@@ -39,7 +39,7 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 | [fips-crypto-scoping](skills/fips-crypto-scoping/SKILL.md) | Maps CUI encryption paths to validated modules and verifies deployed approved-mode evidence. |
 | [gcc-high-decision](skills/gcc-high-decision/SKILL.md) | Compares hosting options against contract, export, collaboration and staffing requirements. |
 
-The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh all three files here together and rerun validation. This repository carries a distribution copy.
+The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh SKILL.md here and rerun validation. This repository carries a distribution copy.
 
 ## CLI vs. Skills boundary
 
@@ -62,7 +62,7 @@ One standalone skill is planned.
 scripts/                       Validators and regression traces
 skills/
   poamslayer/                  Router and feedback guide
-  poamslayer-cli/              CLI instructions and two playbooks
+  poamslayer-cli/              CLI operating manual
   cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
