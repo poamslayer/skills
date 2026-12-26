@@ -43,7 +43,7 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Inventories remote user and admin paths by workload and records verified methods. |
 | [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
 | [fips-crypto-scoping](skills/fips-crypto-scoping/SKILL.md) | Maps CUI encryption paths to validated modules and verifies deployed approved-mode evidence. |
-| [gcc-high-decision](skills/gcc-high-decision/SKILL.md) | Compares hosting options against contract, export, collaboration and staffing requirements. |
+| [cui-collaboration-platform](skills/cui-collaboration-platform/SKILL.md) | Helps choose Microsoft 365 GCC, GCC High or Google Workspace for CUI. |
 
 The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh SKILL.md here and rerun validation. This repository carries a distribution copy.
 
@@ -81,7 +81,7 @@ skills/
   remote-access-scoping/       Remote access inventory and authorization review
   esp-and-msp-scoping/         Provider scope and responsibilities
   fips-crypto-scoping/         CUI encryption and module validation
-  gcc-high-decision/           Hosting and tenant selection
+  cui-collaboration-platform/  Email and file sharing for CUI
   enclave-or-enterprise-decision/  CUI boundary comparison
 ```
 
