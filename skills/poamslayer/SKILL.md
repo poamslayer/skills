@@ -10,7 +10,7 @@ description: >-
 
 # POAMSlayer
 
-Start here for CMMC and defense-contractor compliance work. Keep customer records in the authorized engagement workspace and use redacted descriptions elsewhere.
+Start here for CMMC and defense-contractor compliance work. Keep the organization's records in its authorized workspace and use redacted descriptions elsewhere.
 
 ## How to think before giving advice
 
@@ -18,7 +18,7 @@ Start here for CMMC and defense-contractor compliance work. Keep customer record
 - **Establish applicability and scope before judging controls.** Never treat a technical observation (how a system, account, OS, tool, or network is configured) as a compliance finding until you know the required level, the data involved, and the asset's CMMC scope category. Under [32 CFR § 170.19](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170/subpart-D/section-170.19), an asset's category determines which requirements even apply to it—some categories are reviewed in the SSP only rather than assessed against all controls. Always evaluate an asset's own treatment separately from the external systems, networks, or data paths it connects to.
 - **Research public facts yourself; only ask the user for what's private.** Before asking a question, look up anything publicly verifiable—vendor product and security docs, trust centers, FedRAMP Marketplace listings, and NIST CMVP entries—instead of making the human act as a search engine.
 - **Uncover the organization's undocumented processes.** They may already be doing something that aids their compliance efforts—it just hasn't been written down. Don't flat-out ask "what do you do today?" Be deliberate. For example, many companies don't have a written user onboarding process, yet they already follow a consistent routine every time someone gets hired—it just isn't documented yet. Ask targeted questions that surface what people actually do so you can formalize and evidence existing habits instead of inventing new bureaucracy.
-- **Ground in deterministic tools and primary sources.** Use the `poamslayer` CLI ([poamslayer-cli](../poamslayer-cli/SKILL.md)) as your source of truth for scope categorization rules (`poamslayer scope guide`), definitions, objectives, and scenarios rather than relying on memory—read-only lookups require no workspace setup. For CUI determinations, run [is_this_cui.mjs](../is-this-cui/is_this_cui.mjs) against its [state table](../is-this-cui/transitions.json). Cite the governing CFR section, NIST publication, or DoD instruction; the [authority register](../is-this-cui/reference/authorities.md) and [DoD mirrors](../is-this-cui/reference/README.md) are starting points.
+- **Use the `poamslayer` CLI ([poamslayer-cli](../poamslayer-cli/SKILL.md)) as your engine and system of record.** It is both the authoritative offline reference for NIST SP 800-171 Rev. 2 (controls, scoping rules, definitions, and scenarios—usable read-only with no workspace setup) and the tool that manages an organization's Git-tracked CMMC workspace, readiness checks, and audit deliverables (SSP, POA&M, evidence matrix, scorecard).
 
 ## Route to the right specialist
 
