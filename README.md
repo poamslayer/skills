@@ -24,13 +24,15 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 
 ## Shipped skills
 
-After installing the skills into a project, ask your agent to run `setup-poamslayer` (or `/poamslayer:setup-poamslayer` in Claude Code) to verify the CLI and add a short POAMSlayer routing note to your project's agent instructions (`AGENTS.md`, `CLAUDE.md`, etc.).
+After installing the skills, ask your agent to run `setup-poamslayer` (or `/poamslayer:setup-poamslayer` in Claude Code) to verify the CLI and either initialize a dedicated organization workspace via `poamslayer init` or wire a short POAMSlayer note into an existing repository's `AGENTS.md` / `CLAUDE.md`.
 
 | Skill | What it does |
 | --- | --- |
 | [poamslayer](skills/poamslayer/SKILL.md) | Entry point that sets the scoping-before-controls mindset and routes to specialists. |
-| [setup-poamslayer](skills/setup-poamslayer/SKILL.md) | Verifies CLI availability and wires a short POAMSlayer note into project instructions. |
+| [setup-poamslayer](skills/setup-poamslayer/SKILL.md) | Verifies the CLI and initializes a dedicated POAMSlayer workspace or wires an existing repo's instructions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
+| [cmmc-boundary-diagram](skills/cmmc-boundary-diagram/SKILL.md) | Draws a color-coded CMMC Level 2 assessment boundary and network diagram in draw.io. |
+| [cmmc-diagram-legend](skills/cmmc-diagram-legend/SKILL.md) | Applies the standard five-category CMMC asset color legend to draw.io diagrams. |
 | [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
@@ -66,8 +68,10 @@ One standalone skill is planned.
 scripts/                       Validators and regression traces
 skills/
   poamslayer/                  Entry point, reasoning guidance and router
-  setup-poamslayer/            One-time project instruction setup
+  setup-poamslayer/            Workspace initialization and repo instruction setup
   poamslayer-cli/              CLI operating manual
+  cmmc-boundary-diagram/       Draw.io CMMC assessment boundary and network diagram
+  cmmc-diagram-legend/         Five-category CMMC diagram color legend
   cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow

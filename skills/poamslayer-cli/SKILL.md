@@ -53,7 +53,7 @@ poamslayer objectives edit --help
 | `scenarios list\|search\|get` | Explore 58 practitioner scenarios, acceptable proof, and common mistakes |
 | `scope guide` | Review Level 2 asset categories, documentation rules, and scoping questions |
 | `stack inspect` | Inspect product coverage by role (`E\|S\|T\|I`), tech gaps, and required ODPs |
-| `init` | Scaffold a client workspace (`environment.yaml`, 110 controls, 14 evidence dirs, Git) |
+| `init` | Scaffold a client workspace (`environment.yaml`, `AGENTS.md`, `CLAUDE.md`, 110 controls, 14 evidence dirs, Git) |
 | `sync` | Reconcile target assets, exceptions, and auto-derived fields with `environment.yaml` |
 | `contracts list\|validate\|add\|edit` | Record and validate contract determinations (CUI/FCI/export-control overlay) |
 | `findings list\|resolve` | List and resolve graph-triggered advisory questions with rationale and evidence |
@@ -125,7 +125,8 @@ poamslayer sync
 ```
 
 - `init` defaults to `--stack` `m365-gcch` and an empty `assets: []` inventory; pass `--sample` only for a synthetic machine-shop example.
-- Creating a new directory initializes a local Git repo with a `.gitignore` excluding raw evidence and `exports/` (while keeping `.gitkeep` placeholders). Existing directories reuse Git or require `--git` to initialize it.
+- Creating a new directory initializes a local Git repo with a `.gitignore` excluding raw evidence and `exports/` (while keeping `AGENTS.md`, `CLAUDE.md`, and `.gitkeep` placeholders trackable). Existing directories reuse Git or require `--git` to initialize it.
+- `init` also scaffolds `AGENTS.md` (a short POAMSlayer instruction block) and `CLAUDE.md` (`@AGENTS.md`) without overwriting existing copies.
 - During Meeting 1, use `scope guide` and `schema environment` to populate `environment.yaml`: set explicit `scope_category` (`cui`, `spa`, `crma`, `specialized`, `out_of_scope`), `risk_policy` for `crma`/`specialized` assets, `separation` for `out_of_scope` assets, dependency links (`auth_via`, `managed_by`, `protected_by`, `logs_to`), local `app_rbac` / standalone / manual exceptions, CUI `flows`, and CSP/CMVP/MSP validation fields. Preview and apply `sync` after every graph change.
 
 ### 2. Record contracts, objectives, and follow-up discovery

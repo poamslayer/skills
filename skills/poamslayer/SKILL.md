@@ -26,7 +26,7 @@ Load the linked skill for the closest task. The right column names future specia
 
 | Task | Use now | Planned specialist |
 | --- | --- | --- |
-| Configure a project so agents use POAMSlayer by default | [setup-poamslayer](../setup-poamslayer/SKILL.md) on explicit setup requests. | — |
+| Initialize a POAMSlayer workspace or wire an existing repo so agents use POAMSlayer by default | [setup-poamslayer](../setup-poamslayer/SKILL.md) on explicit setup requests. | — |
 | Decide whether a file, field, attachment or reused detail is CUI, FCI, proprietary or public | [is-this-cui](../is-this-cui/SKILL.md) for each item. Record marking discrepancies separately. | `cui-re-use-triage` |
 | Review banners, dissemination controls or distribution statements after a CUI determination | [cui-marking-check](../cui-marking-check/SKILL.md) for marking requirements and correction. | — |
 | Determine whether a part or its data is subject to ITAR or EAR and identify a USML entry or ECCN | [export-classification](../export-classification/SKILL.md) for the classification memo. Identify who can resolve pending questions. | — |
@@ -34,6 +34,7 @@ Load the linked skill for the closest task. The right column names future specia
 | Scope CUI encryption and verify FIPS module evidence | [fips-crypto-scoping](../fips-crypto-scoping/SKILL.md) for deployment, approved mode and scoring. | — |
 | Decide whether a contract, export restriction or workflow requires GCC High or another hosting option | [gcc-high-decision](../gcc-high-decision/SKILL.md) to compare offerings, terms and operating cost. | — |
 | Map CUI flows, categorize assets, check findings, or draft an SSP and deliverables | [poamslayer-cli](../poamslayer-cli/SKILL.md) for scope guidance, workspace records, checks and rendering. | — |
+| Draw a CMMC network or assessment boundary diagram in draw.io | [cmmc-boundary-diagram](../cmmc-boundary-diagram/SKILL.md) with [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md) for the five-category color legend. | — |
 | Inventory remote access through VPN, Microsoft 365, RMM or cloud admin consoles | [remote-access-scoping](../remote-access-scoping/SKILL.md) for access paths, privileged sessions and the method register. | — |
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Compare an enclave against the existing scope | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) to compare boundaries and test retained copies and alternate routes. | — |
