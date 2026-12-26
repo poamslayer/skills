@@ -78,7 +78,18 @@ poamslayer scenarios search "printer"
 poamslayer scenarios get printing-cui-from-virtual-enclave
 poamslayer scope guide
 poamslayer stack inspect --preset m365-gcch
+poamslayer stack inspect --preset m365-gcch --gaps
+poamslayer objectives list --poam-eligible false --sprs-points 5
+poamslayer objectives list --cadence quarterly --paired-evidence --guidance
+poamslayer objectives search "access" --category app_rbac
+poamslayer scenarios list --family MP
+poamslayer scenarios list --objective '3.5.3[a]'
 ```
+
+- `--gaps` shows technology objectives without an E match in `uncovered_technology_details`, along with IDs, counts, and `required_odps` for objectives matched by any selected product (independently of technology gaps and `--role`).
+- Objective list and search filters combine. `--category` matches any role in that category. `--poam-eligible` matches explicit booleans only. The unfiltered list preserves conditional eligibility text and null SPRS weights.
+- `--cadence` uses the control default. For paired evidence, collect a distinct record from each group for the same scope. List with `--guidance` to read `overEngineering` and other advice once per control ID.
+- Scenario filters accept family codes or numbers and control or objective IDs. Combined filters must match the same linked objective.
 
 - **Separate quoted source text from editorial guidance.** In `definitions get`, `official_definition.kind` distinguishes official glossary excerpts, requirements, and discussion text from editorial briefs, traps, and questions. Never treat editorial aids or advisory findings as workspace statuses.
 - **Check linked scenarios and terms before deciding applicability.** For example, `3.1.12[a]` links `remote-access` — office attendance alone does not settle remote access applicability; verify cloud routes, home VPNs, and vendor support sessions first.
