@@ -1,7 +1,7 @@
 {
   "name": "poamslayer",
-  "version": "0.1.0",
-  "description": "Route CMMC scoping, mock assessments, POA&M closeout, enclave decisions, remote access scoping, provider scoping, GCC High decisions, FIPS cryptography scoping, CUI marking and export questions to POAMSlayer skills.",
+  "version": "0.2.0",
+  "description": "Route CMMC setup, scoping, mock assessments, POA&M closeout, enclave decisions, remote access scoping, provider scoping, GCC High decisions, FIPS cryptography scoping, CUI marking and export questions to POAMSlayer skills.",
   "author": { "name": "POAMSlayer" },
   "repository": "https://github.com/poamslayer/skills",
   "keywords": ["cmmc", "cui", "itar", "ear", "poamslayer"]

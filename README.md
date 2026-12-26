@@ -24,9 +24,12 @@ The CUI runner and repository validators use Node.js 22.12 or later and require 
 
 ## Shipped skills
 
+After installing the skills into a project, ask your agent to run `setup-poamslayer` (or `/poamslayer:setup-poamslayer` in Claude Code) to verify the CLI and add a short POAMSlayer routing note to your project's agent instructions (`AGENTS.md`, `CLAUDE.md`, etc.).
+
 | Skill | What it does |
 | --- | --- |
-| [poamslayer](skills/poamslayer/SKILL.md) | Routes a question to the available specialists and identifies any open decisions. |
+| [poamslayer](skills/poamslayer/SKILL.md) | Entry point that sets the scoping-before-controls mindset and routes to specialists. |
+| [setup-poamslayer](skills/setup-poamslayer/SKILL.md) | Verifies CLI availability and wires a short POAMSlayer note into project instructions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
 | [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
@@ -62,7 +65,8 @@ One standalone skill is planned.
 .github/workflows/ci.yml       Push and pull request checks
 scripts/                       Validators and regression traces
 skills/
-  poamslayer/                  Router and feedback guide
+  poamslayer/                  Entry point, reasoning guidance and router
+  setup-poamslayer/            One-time project instruction setup
   poamslayer-cli/              CLI operating manual
   cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
