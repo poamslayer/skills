@@ -29,3 +29,13 @@ For CMMC, NIST SP 800-171, DFARS, CUI, or export-control work, start with the `p
 ```
 
 Report the CLI version, the workspace or instruction files created or updated, and remind the user to open or restart their agent session in that directory so the instructions take effect.
+
+## 3. Optional: GitHub Issues labels (for OPA / POA&M tracking)
+
+If the workspace has a GitHub remote (verify with `gh repo view` from inside the repo), ask whether the user wants to track remediation and evidence tasks in GitHub Issues. If yes, create the three canonical POAMSlayer labels (skip creating per-family NIST labels; keep objective IDs in the issue body and use GitHub Milestones for phases and due dates):
+
+```bash
+gh label create opa --color 0052CC --description "Pre-assessment remediation / build work (Operational Plan of Action)" --force
+gh label create poam --color D73A4A --description "Formal 32 CFR 170.21 POA&M item (180-day closeout clock)" --force
+gh label create evidence --color 7057FF --description "Proof, SOP, or recurring cadence task (no technical build needed)" --force
+```

@@ -163,10 +163,10 @@ Exports write to `exports/<target>.<format>` by default (override with `--out`).
 | Target | Formats (first is default) | Contents |
 |--------|----------------------------|----------|
 | `ssp` | `md`, `html`, `docx`, `pdf` | System Security Plan, boundary, asset categorization table, controls |
-| `evidence-matrix` | `html`, `docx`, `pdf` | Objective-to-evidence register and status |
-| `matrix` | `html` | Interactive control applicability matrix |
-| `build-plan` | `md`, `html` | Prioritized remediation and implementation plan |
-| `poam` | `md`, `html`, `docx`, `pdf` | Plan of Action & Milestones register |
+| `evidence-matrix` | `html`, `docx`, `pdf`, `csv` | Objective-to-evidence register and status |
+| `matrix` | `html`, `csv` | Control applicability matrix (interactive in HTML) |
+| `build-plan` | `md`, `html`, `csv` | Prioritized remediation and implementation plan |
+| `poam` | `md`, `html`, `docx`, `pdf`, `csv` | Plan of Action & Milestones register |
 | `flows` | `mmd` | Mermaid data-flow diagram from `environment.yaml` `flows` |
 | `scorecard` | `md`, `html`, `docx`, `pdf` | SPRS summary and conditional eligibility scorecard |
 | `readiness` | `md`, `html`, `docx`, `pdf` | Full assessment readiness report |
