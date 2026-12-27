@@ -28,7 +28,7 @@ For a settled non-CUI determination, record any CUI label as a discrepancy and r
 
 1. For Controlled Technical Information (CTI) or export-controlled DoD technical information, use DoDI 5230.24 §§ 3–4 and the controlling DoD office's assignment. Verify the applicable statement B–F, the permitted audience, the reason or category where required, the determination date, and the controlling office. For Statement F, verify the further-distribution authority and the instruction's limits on its use.
 2. Check that the statement letter appears in the designation indicator in place of the LDC where required. Verify that the full statement appears beneath and separate from the block. Compare the wording with the official statement for that letter. A distribution statement alone cannot settle CUI status or establish export jurisdiction.
-3. Verify that the prescribed export-control warning is present where applicable and agrees with the statement and documented export decision. Refer conflicting access, release, or jurisdiction instructions to the controlling office and [export-control-overlay](../export-control-overlay/SKILL.md).
+3. Verify that the prescribed export-control warning is present where applicable and agrees with the statement and documented export decision. Refer conflicting access, release, or jurisdiction instructions to the controlling office and [export-control](../export-control/SKILL.md).
 
 ## Correct received marking defects
 

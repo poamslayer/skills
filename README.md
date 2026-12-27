@@ -39,8 +39,7 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | [cmmc-boundary-diagram](skills/cmmc-boundary-diagram/SKILL.md) | Draws a color-coded CMMC Level 2 assessment boundary and network diagram in draw.io. Includes the five-category asset legend. |
 | [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
-| [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
-| [export-control-overlay](skills/export-control-overlay/SKILL.md) | Applies a classification to a proposed access, handling or hosting arrangement. |
+| [export-control](skills/export-control/SKILL.md) | Applies ITAR and EAR judgment across classification ownership, DDTC registration, CUI boundaries, and unauthorized releases. |
 | [vulnerability-scanning](skills/vulnerability-scanning/SKILL.md) | Evaluates existing scanning coverage and manual options for uncovered devices. |
 | [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Weighs enclave savings against the cost of running two systems based on who needs CUI and how they work. |
@@ -82,8 +81,7 @@ skills/
   cmmc-boundary-diagram/       Draw.io CMMC boundary diagram and asset legend
   cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
-  export-classification/       Classification memo workflow
-  export-control-overlay/      Access and handling review
+  export-control/              ITAR and EAR judgment across classification, registration, and access
   vulnerability-scanning/      Scanning coverage and tool selection
   poam-closeout/               POA&M eligibility and closure verification
   remote-access-scoping/       Remote access paths
