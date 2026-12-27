@@ -230,6 +230,19 @@ for (const { name } of folders) {
   check(relative(root, file), () => metadata(file));
 }
 
+const router = resolve(skills, "poamslayer/SKILL.md");
+check(relative(root, router), () => {
+  const routes = new Set();
+  for (const href of markdownLinks(read(router))) {
+    const path = localPath(href);
+    if (path) routes.add(resolve(dirname(router), path));
+  }
+  for (const { name } of folders) {
+    const target = resolve(skills, name, "SKILL.md");
+    if (target !== router) assert.ok(routes.has(target), `Missing route to ${relative(root, target)}`);
+  }
+});
+
 const files = [resolve(root, "README.md"), ...markdownFiles(skills)];
 let links = 0;
 for (const file of files) {
