@@ -101,6 +101,9 @@ poamslayer scenarios list --objective '3.5.3[a]'
 - Results are compact JSON on stdout; pass `--pretty` to indent when reading by hand.
 - Status messages and errors go to stderr, and failures exit non-zero.
 - **Exit zero does not mean audit-clean.** Always read the JSON returned by `check`: `gaps`, `warnings`, and `findings` can all be non-empty on exit `0`. Only `errors` (or broken, contradictory, missing, or future-dated evidence under `--strict-evidence`) cause `check` to exit non-zero.
+- **Enforcing (`E`) vs. supporting (`S`) roles:** A supporting match (such as `Microsoft Entra ID (S)` on `3.1.2[b]`) does not establish enforcement on its own; review `supporting_mechanism_only` gaps in `check` and confirm where the requirement is actually enforced.
+- **Read `exceptions` alongside `target_assets`:** Do not treat `target_assets` as the complete asset list for an objective; standalone hosts, manual overrides, and local `app_rbac` systems can appear only in `exceptions`.
+- **Generic fallback labels:** Broad class labels in `target_assets` (such as `Workforce` or `Applications`) mean no concrete asset IDs matched from `environment.yaml`; reconcile them against the actual boundary rather than treating them as an enumerated asset list.
 
 ## Run commands safely
 
