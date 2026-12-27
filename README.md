@@ -28,7 +28,12 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 
 | Skill | What it does |
 | --- | --- |
-| [poamslayer](skills/poamslayer/SKILL.md) | Entry point that sets the scoping-before-controls mindset and routes to specialists. |
+| [poamslayer](skills/poamslayer/SKILL.md) | Entry point and router that points to POAMSlayer principles and specialists. |
+| [principle-lowest-friction-compliance](skills/principle-lowest-friction-compliance/SKILL.md) | Leads with the lowest-friction defensible CMMC implementation while respecting non-negotiable technical requirements. |
+| [principle-compliance-vs-security](skills/principle-compliance-vs-security/SKILL.md) | Balances compliance obligations against stronger security options and keeps the two distinct. |
+| [principle-scope-before-controls](skills/principle-scope-before-controls/SKILL.md) | Establishes level, data, and asset scope category before treating any observation as a finding. |
+| [principle-research-before-asking](skills/principle-research-before-asking/SKILL.md) | Checks public vendor, FedRAMP, and NIST CMVP sources before asking the user for private facts. |
+| [principle-discover-existing-processes](skills/principle-discover-existing-processes/SKILL.md) | Surfaces and formalizes undocumented compliance routines instead of inventing new bureaucracy. |
 | [setup-poamslayer](skills/setup-poamslayer/SKILL.md) | Verifies the CLI and initializes a dedicated POAMSlayer workspace or wires an existing repo's instructions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
 | [cmmc-boundary-diagram](skills/cmmc-boundary-diagram/SKILL.md) | Draws a color-coded CMMC Level 2 assessment boundary and network diagram in draw.io. |
@@ -68,7 +73,12 @@ One standalone skill is planned.
 .github/workflows/ci.yml       Push and pull request checks
 scripts/                       Validators and regression traces
 skills/
-  poamslayer/                  Entry point, reasoning guidance and router
+  poamslayer/                  Entry point and router
+  principle-lowest-friction-compliance/  Open-book, lowest-friction compliance principle
+  principle-compliance-vs-security/      Compliance vs. security principle
+  principle-scope-before-controls/       Scope-before-controls principle
+  principle-research-before-asking/      Research public facts first principle
+  principle-discover-existing-processes/ Discover existing processes principle
   setup-poamslayer/            Workspace initialization and repo instruction setup
   poamslayer-cli/              CLI operating manual
   cmmc-boundary-diagram/       Draw.io CMMC assessment boundary and network diagram
