@@ -44,7 +44,7 @@ Registry categories link to the local mirror. "Tier" follows ADR-0004: 1 is regu
 - **Registry:** [Export Control: Export Controlled](cui-registry/Export-Control--Export-Controlled.md).
 - **Authority:** The ITAR (22 CFR 120 to 130) and the EAR (15 CFR 730 to 774) (Tier 1). 5230.24 says this category's information "is export controlled", and DoDD 5230.25 (Tier 2) governs how it is withheld.
 - **Outcome:** CUI if the test passes.
-- **Test:** Is the content ITAR technical data (22 CFR 120.33) or EAR "technology" (15 CFR 772.1) that is controlled for export? Use the `export-classification` skill to decide jurisdiction and classification. If the content is controlled, it is Export Controlled CUI, and it is often CTI as well. If it is EAR99 or not subject to the EAR (15 CFR 734.3(b)(3)), this category gives it no CUI basis.
+- **Test:** Is the content ITAR technical data (22 CFR 120.33) or EAR "technology" (15 CFR 772.1) that is controlled for export? Use the `export-control` skill to handle jurisdiction and classification ownership. If the content is controlled, it is Export Controlled CUI, and it is often CTI as well. If it is EAR99 or not subject to the EAR (15 CFR 734.3(b)(3)), this category gives it no CUI basis.
 - **2012 edition:** Statements B, C, D and E, "Assigned pursuant to subpart 800.209 of title 31, CFR ... ITAR; and EAR." At the time, 31 CFR 800.209 was the definition of "critical technologies" in the CFIUS foreign investment rule. It was renumbered on 2020-02-13 (eCFR version history). A definition tells you what the category is aimed at. It is not a safeguarding authority.
 
 ### d. Direct Military Support
