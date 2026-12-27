@@ -3,7 +3,7 @@ name: poamslayer
 description: >-
   Entry point for CMMC Level 1 or Level 2, NIST SP 800-171, DFARS, CUI vs FCI,
   ITAR or EAR, scoping, asset categorization, provider access, remote access,
-  Microsoft 365, Google Workspace, FIPS validation, mock assessments, SSPs and POA&M closeout. Use for
+  Microsoft 365, Google Workspace, FIPS validation, SSPs and POA&M closeout. Use for
   any CMMC or defense-contractor compliance question before jumping to control
   findings or remediation.
 ---
@@ -46,7 +46,6 @@ Load the linked skill for the closest task. The right column names future specia
 | Inventory remote access through VPN, Microsoft 365, RMM or cloud admin consoles | [remote-access-scoping](../remote-access-scoping/SKILL.md) | — |
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Decide whether an enclave makes sense for the people and workflows that need CUI | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) | — |
-| Sample objectives, test evidence or prepare stakeholder questions | [mock-assessment](../mock-assessment/SKILL.md) for sampling, evidence pairing and retest. | — |
 | Decide whether existing vulnerability scanning covers all in-scope devices or another tool is needed | [vulnerability-scanning](../vulnerability-scanning/SKILL.md) | — |
 | Check Conditional Level 2 eligibility or prepare formal POA&M closeout | [poam-closeout](../poam-closeout/SKILL.md) for deadlines, evidence and independent retest. | — |
 

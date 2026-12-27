@@ -34,7 +34,7 @@ If any condition fails, record the blocking requirements and keep their remediat
 
 1. Trace each item to the original failed objectives, affected paths, and root cause. Confirm the approved change is deployed across the assessed population. Document what was sampled and why.
 2. Pair the implementation artifact with independent evidence of effective operation. For example, pair the approved VPN rollout and deployed configuration with a dated retest of the affected connections and module evidence on both relevant endpoints. A policy, ticket, purchase order, or planned milestone alone is insufficient.
-3. Have a reviewer independent of the implementation reproduce the original test after remediation. Record reviewer, date, assets and sample, expected and actual results, and residual gaps. Use [mock-assessment](../mock-assessment/SKILL.md) for sampling and evidence pairing. Keep failed, partially demonstrated, or contradictory items open.
+3. Have a reviewer independent of the implementation reproduce the original test after remediation. Record reviewer, date, assets and sample, expected and actual results, and residual gaps. Keep failed, partially demonstrated, or contradictory items open.
 4. Store the dated verification files in the authorized workspace and record their workspace-relative paths in `closure_evidence`. Verify every reference resolves. Set `closed_at` to the verified closure date only after a passing retest and the required evidence are recorded. Track the official closeout assessment and posting separately.
 
 ## Validate and render

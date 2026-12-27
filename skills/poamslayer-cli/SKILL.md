@@ -13,7 +13,7 @@ description: Local CMMC Level 2 (and Level 1 sampling) assessment CLI for turnin
 
 | Topic | Location |
 |-------|----------|
-| Standalone consulting & assessment skills (CUI, ITAR/EAR, scoping, mock assessment, POA&M closeout) | https://github.com/poamslayer/skills |
+| Standalone consulting & assessment skills (CUI, ITAR/EAR, scoping, POA&M closeout) | https://github.com/poamslayer/skills |
 | Contract intake, graph findings, evidence pairing, CSP/CMVP/MSP validation, POA&M & SPRS closeout | https://github.com/poamslayer/poamslayer-cli/blob/main/docs/assessment-workflows.md |
 | Full CLI reference and control-plane graph guide | https://github.com/poamslayer/poamslayer-cli/blob/main/README.md |
 | Data bundle, resolver, and schema design | https://github.com/poamslayer/poamslayer-cli/blob/main/ARCHITECTURE.md |
