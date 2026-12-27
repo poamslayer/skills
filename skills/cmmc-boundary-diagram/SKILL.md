@@ -1,13 +1,15 @@
 ---
 name: cmmc-boundary-diagram
-description: Draw the network diagram of the CMMC Level 2 Assessment Scope in draw.io, color-coded by asset category, from the assets and categories already recorded in the workspace or SSP and from the environment or firewall config the operator describes. Use whenever an operator asks for the network diagram, the boundary diagram, or the scoping diagram, or after assets have been categorized.
+description: Draw the network diagram of the CMMC Level 2 Assessment Scope in draw.io, color-coded by asset category, from the assets and categories already recorded in the workspace or SSP and from the environment or firewall config the operator describes. Use whenever an operator asks for the network diagram, the boundary diagram, or the scoping diagram, or after assets have been categorized. Also use for the asset color legend on CMMC or NIST SP 800-171 diagrams.
 ---
 
 # CMMC boundary diagram
 
-This skill draws one artifact: the network diagram of the CMMC Assessment Scope that the CMMC Level 2 Scoping Guide requires every organization to provide for pre-assessment scoping discussions. It is a zone-based (trust-boundary) architecture diagram, suitable for the SSP or a C3PAO: nested labeled boundaries, every asset colored by its category using [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md), and every boundary crossing labeled with what it carries and how it is protected.
+For legend-only requests, go directly to step 2 and skip the full network layout and workspace outputs.
 
-It draws decisions; it does not make them. The category of each asset comes from the record. Use [poamslayer](../poamslayer/SKILL.md) and `poamslayer scope guide` ([poamslayer-cli](../poamslayer-cli/SKILL.md)) to categorize an asset, [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) to place a provider, and `poamslayer scope guide` alongside `poamslayer findings list` to verify whether a segment is actually separated. This skill is for the network and boundary picture only. For CUI data-flow diagrams derived from workspace `flows`, use `poamslayer render flows`.
+The CMMC Level 2 Scoping Guide requires a network diagram of the CMMC Assessment Scope for pre-assessment scoping discussions. It is a zone-based (trust-boundary) architecture diagram, suitable for the SSP or a C3PAO: nested labeled boundaries, every asset colored by its category using the legend in step 2, and every boundary crossing labeled with what it carries and how it is protected.
+
+Use the recorded category for each asset. Use [poamslayer](../poamslayer/SKILL.md) and `poamslayer scope guide` ([poamslayer-cli](../poamslayer-cli/SKILL.md)) to categorize an asset, [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) to place a provider, and `poamslayer scope guide` alongside `poamslayer findings list` to verify whether a segment is actually separated. For CUI data-flow diagrams derived from workspace `flows`, use `poamslayer render flows`.
 
 ## Inputs
 
@@ -31,15 +33,17 @@ When the record holds no categorized assets yet, stop and recommend categorizing
 
 ### 2. Color every asset by its recorded category
 
-Use the standard five-category palette from [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md):
+Use this palette on CMMC and NIST SP 800-171 diagrams, including data-flow diagrams. For legend-only edits, preserve the existing layout. Apply the fill and stroke for each asset’s recorded category and include all five labeled swatches in the legend box.
 
-| Category | Fill | Stroke | Style |
-| --- | --- | --- | --- |
-| CUI Asset (processes, stores, or transmits CUI) | #e1d5e7 | #9673a6 | solid, strokeWidth=2 |
-| Contractor Risk Managed Asset | #d5e8d4 | #82b366 | solid |
-| Security Protection Asset | #dae8fc | #6c8ebf | solid |
-| Specialized Asset (OT, IoT, IIoT, GFE, restricted information system, test equipment) | #ffe6cc | #d79b00 | solid |
-| Out-of-Scope Asset | #f5f5f5 | #666666 | dashed, fontColor #333333 |
+| Category | Color | Fill | Stroke | Style |
+| --- | --- | --- | --- | --- |
+| CUI Asset (processes, stores, or transmits CUI) | Purple | #e1d5e7 | #9673a6 | solid, strokeWidth=2 |
+| Contractor Risk Managed Asset (CRMA) | Green | #d5e8d4 | #82b366 | solid |
+| Security Protection Asset (SPA) | Blue | #dae8fc | #6c8ebf | solid |
+| Specialized Asset (OT, IoT, IIoT, GFE, restricted information system, test equipment) | Orange | #ffe6cc | #d79b00 | solid |
+| Out-of-Scope Asset | Grey | #f5f5f5 | #666666 | dashed, fontColor #333333 |
+
+For example, use `fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;` for a CUI Asset in draw.io.
 
 If the operator supplies a different color scheme, use theirs, and keep purple meaning only CUI.
 
@@ -97,7 +101,7 @@ Use it exactly when the record shows the tenant is GCC High. For any other tenan
 
 #### Legend (bottom)
 
-Three columns: the five category swatches from [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md), the cloud service provider boundary swatch, the assessment boundary line, the firewall zone line, and the cross-zone flow arrow.
+Three columns: the five category swatches from step 2, the cloud service provider boundary swatch, the assessment boundary line, the firewall zone line, and the cross-zone flow arrow.
 
 ### 4. Parsing a firewall config (FortiGate example; adapt for others)
 

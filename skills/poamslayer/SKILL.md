@@ -42,7 +42,7 @@ Load the linked skill for the closest task. The right column names future specia
 | Scope CUI encryption and verify FIPS module evidence | [fips-crypto-scoping](../fips-crypto-scoping/SKILL.md) for module validation and approved mode. | — |
 | Choose an email and file sharing platform for CUI | [cui-collaboration-platform](../cui-collaboration-platform/SKILL.md) | — |
 | Map CUI flows, categorize assets, check findings, or draft an SSP and deliverables | [poamslayer-cli](../poamslayer-cli/SKILL.md) for scope guidance, workspace records, checks and rendering. | — |
-| Draw a CMMC network or assessment boundary diagram in draw.io | [cmmc-boundary-diagram](../cmmc-boundary-diagram/SKILL.md) with [cmmc-diagram-legend](../cmmc-diagram-legend/SKILL.md) for the five-category color legend. | — |
+| Draw a CMMC network or boundary diagram or apply the asset color legend | [cmmc-boundary-diagram](../cmmc-boundary-diagram/SKILL.md) | — |
 | Inventory remote access through VPN, Microsoft 365, RMM or cloud admin consoles | [remote-access-scoping](../remote-access-scoping/SKILL.md) | — |
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Decide whether an enclave makes sense for the people and workflows that need CUI | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) | — |

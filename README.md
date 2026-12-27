@@ -36,8 +36,7 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | [principle-discover-existing-processes](skills/principle-discover-existing-processes/SKILL.md) | Surfaces and formalizes undocumented compliance routines instead of inventing new bureaucracy. |
 | [setup-poamslayer](skills/setup-poamslayer/SKILL.md) | Verifies the CLI and initializes a dedicated POAMSlayer workspace or wires an existing repo's instructions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
-| [cmmc-boundary-diagram](skills/cmmc-boundary-diagram/SKILL.md) | Draws a color-coded CMMC Level 2 assessment boundary and network diagram in draw.io. |
-| [cmmc-diagram-legend](skills/cmmc-diagram-legend/SKILL.md) | Applies the standard five-category CMMC asset color legend to draw.io diagrams. |
+| [cmmc-boundary-diagram](skills/cmmc-boundary-diagram/SKILL.md) | Draws a color-coded CMMC Level 2 assessment boundary and network diagram in draw.io. Includes the five-category asset legend. |
 | [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-classification](skills/export-classification/SKILL.md) | Documents the technical data test and the ITAR or EAR classification review. |
@@ -80,8 +79,7 @@ skills/
   principle-discover-existing-processes/ Discover existing processes principle
   setup-poamslayer/            Workspace initialization and repo instruction setup
   poamslayer-cli/              CLI operating manual
-  cmmc-boundary-diagram/       Draw.io CMMC assessment boundary and network diagram
-  cmmc-diagram-legend/         Five-category CMMC diagram color legend
+  cmmc-boundary-diagram/       Draw.io CMMC boundary diagram and asset legend
   cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-classification/       Classification memo workflow
