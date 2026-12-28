@@ -41,6 +41,7 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-control](skills/export-control/SKILL.md) | Applies ITAR and EAR judgment across classification ownership, DDTC registration, CUI boundaries, and unauthorized releases. |
 | [vulnerability-scanning](skills/vulnerability-scanning/SKILL.md) | Evaluates existing scanning coverage and manual options for uncovered devices. |
+| [evidence-review](skills/evidence-review/SKILL.md) | Reviews freshness and pairs records with tests for C3PAO prep. |
 | [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
 | [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Weighs enclave savings against the cost of running two systems based on who needs CUI and how they work. |
 | [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Identifies remote access paths through external networks, including Microsoft 365, VPNs and RMM tools. |
@@ -52,8 +53,8 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 
 ## CLI vs. Skills boundary
 
-- **`poamslayer-cli` (TypeScript, Node.js 22.12+)** owns deterministic lookup data (110 controls, 320 objectives, definitions, scenarios and stack profiles), workspace state (`environment.yaml` and `controls/*.yaml`), mechanical checks and calculations (`check`, SPRS and POA&M gates), and document rendering (`render`). Its `SKILL.md` is the CLI operating manual.
-- **`poamslayer/skills`** owns judgment calls, decision procedures, consulting playbooks, practitioner disagreements and role-specific guidance. Skills use `poamslayer` commands for lookup data and keep that data in the CLI.
+- **Normative + mechanical.** `poamslayer-cli` provides NIST SP 800-171 Rev. 2 requirements and SP 800-171A objectives under 32 CFR Part 170, maintains workspace records, runs checks, calculates SPRS scores and POA&M eligibility, and renders deliverables.
+- **Informative + consulting.** `poamslayer/skills` applies CMMC Assessment Guide discussion and notes to scoping, implementation and C3PAO prep. Suggested cadences and evidence pairings add no pass/fail criteria.
 
 ## Roadmap
 
@@ -83,6 +84,7 @@ skills/
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-control/              ITAR and EAR judgment across classification, registration, and access
   vulnerability-scanning/      Scanning coverage and tool selection
+  evidence-review/             Evidence freshness and C3PAO prep
   poam-closeout/               POA&M eligibility and closure verification
   remote-access-scoping/       Remote access paths
   esp-and-msp-scoping/         Provider scope and responsibilities

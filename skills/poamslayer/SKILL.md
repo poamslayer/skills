@@ -26,7 +26,7 @@ Read the leaf skill in full for any principle that applies to the task.
 
 ## Engine and system of record
 
-Use the `poamslayer` CLI ([poamslayer-cli](../poamslayer-cli/SKILL.md)) as your engine and system of record. It is both the authoritative offline reference for NIST SP 800-171 Rev. 2 (controls, scoping rules, definitions, and scenarios—usable read-only with no workspace setup) and the tool that manages an organization's Git-tracked CMMC workspace, readiness checks, and audit deliverables (SSP, POA&M, evidence matrix, scorecard).
+Use the `poamslayer` CLI ([poamslayer-cli](../poamslayer-cli/SKILL.md)) as the system of record for the Git-tracked workspace, mechanical checks and deliverables. Look up normative requirements and objectives offline without a workspace. Treat specialist recommendations as informative consulting guidance.
 
 ## Route to the right specialist
 
@@ -46,6 +46,7 @@ Load the linked skill for the closest task. The right column names future specia
 | Place a CSP, MSP or MSSP service in scope and verify shared responsibilities | [esp-and-msp-scoping](../esp-and-msp-scoping/SKILL.md) for provider scope, cloud evidence and the CRM. | — |
 | Decide whether an enclave makes sense for the people and workflows that need CUI | [enclave-or-enterprise-decision](../enclave-or-enterprise-decision/SKILL.md) | — |
 | Decide whether existing vulnerability scanning covers all in-scope devices or another tool is needed | [vulnerability-scanning](../vulnerability-scanning/SKILL.md) | — |
+| Review evidence freshness or pair records with tests before a C3PAO assessment | [evidence-review](../evidence-review/SKILL.md) | — |
 | Check Conditional Level 2 eligibility or prepare formal POA&M closeout | [poam-closeout](../poam-closeout/SKILL.md) for deadlines, evidence and independent retest. | — |
 
 For errors in these instructions, follow the [redacted feedback process](references/skill-feedback.md).

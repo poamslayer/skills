@@ -12,3 +12,7 @@ description: Verify FedRAMP claims for cloud services such as ERP software and s
 **MSPs.** Admin privileges alone don’t make an MSP’s tools CUI Assets. Check whether tickets, session recordings or backups actually process, store or transmit CUI. If the service handles only Security Protection Data, such as security logs or configurations, assess it as a Security Protection Asset. If it handles CUI, apply the cloud or non-cloud rules in [32 CFR § 170.19, Table 4](https://www.ecfr.gov/current/title-32/section-170.19). Document each provider’s role in the SSP and verify responsibilities against the customer responsibility matrix.
 
 **RMM tools.** Do you need FedRAMP-authorized NinjaOne? Commercial NinjaOne may be sufficient if your procedures and settings keep CUI out of the service. Instruct users to close all sensitive files, emails and browser tabs before an IT technician connects through NinjaOne. Technicians must not open, view or transfer CUI during the session. If the service handles only Security Protection Data, assess it as a Security Protection Asset.
+
+- When technicians use shared or service accounts, verify how the provider attributes actions to each technician and revokes individual access.
+- Check who can open a remote shell, who holds encryption keys and what keeps CUI out of file transfers and session recordings.
+- If technicians could access ITAR technical data, verify each technician’s U.S. person status and use [export-control](../export-control/SKILL.md) to assess authorization.
