@@ -52,8 +52,8 @@ The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-
 
 ## CLI vs. Skills boundary
 
-- **`poamslayer-cli` (TypeScript, Node.js 22.12+)** owns deterministic lookup data (110 controls, 320 objectives, definitions, scenarios and stack profiles), workspace state (`environment.yaml` and `controls/*.yaml`), mechanical checks and calculations (`check`, SPRS and POA&M gates), and document rendering (`render`). Its `SKILL.md` is the CLI operating manual.
-- **`poamslayer/skills`** owns judgment calls, decision procedures, consulting playbooks, practitioner disagreements and role-specific guidance. Skills use `poamslayer` commands for lookup data and keep that data in the CLI.
+- **Normative + mechanical.** `poamslayer-cli` provides NIST SP 800-171 Rev. 2 requirements and SP 800-171A objectives under 32 CFR Part 170, maintains workspace records, runs checks, calculates SPRS scores and POA&M eligibility, and renders deliverables.
+- **Informative + consulting.** `poamslayer/skills` applies CMMC Assessment Guide discussion and notes to scoping, implementation and C3PAO prep. Suggested cadences and evidence pairings add no pass/fail criteria.
 
 ## Roadmap
 

@@ -26,7 +26,7 @@ Read the leaf skill in full for any principle that applies to the task.
 
 ## Engine and system of record
 
-Use the `poamslayer` CLI ([poamslayer-cli](../poamslayer-cli/SKILL.md)) as your engine and system of record. It is both the authoritative offline reference for NIST SP 800-171 Rev. 2 (controls, scoping rules, definitions, and scenarios—usable read-only with no workspace setup) and the tool that manages an organization's Git-tracked CMMC workspace, readiness checks, and audit deliverables (SSP, POA&M, evidence matrix, scorecard).
+Use the `poamslayer` CLI ([poamslayer-cli](../poamslayer-cli/SKILL.md)) as the system of record for the Git-tracked workspace, mechanical checks and deliverables. Look up normative requirements and objectives offline without a workspace. Treat specialist recommendations as informative consulting guidance.
 
 ## Route to the right specialist
 
