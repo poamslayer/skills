@@ -29,24 +29,20 @@ After installing the skills, ask your agent to run `setup-poamslayer` (or `/poam
 | Skill | What it does |
 | --- | --- |
 | [poamslayer](skills/poamslayer/SKILL.md) | Entry point and router that points to POAMSlayer principles and specialists. |
-| [principle-lowest-friction-compliance](skills/principle-lowest-friction-compliance/SKILL.md) | Leads with the lowest-friction defensible CMMC implementation while respecting non-negotiable technical requirements. |
+| [principle-lowest-friction-compliance](skills/principle-lowest-friction-compliance/SKILL.md) | Leads with the lowest-friction defensible CMMC implementation, tool choice, or enclave boundary while respecting non-negotiable technical requirements. |
 | [principle-compliance-vs-security](skills/principle-compliance-vs-security/SKILL.md) | Balances compliance obligations against stronger security options and keeps the two distinct. |
-| [principle-scope-before-controls](skills/principle-scope-before-controls/SKILL.md) | Establishes level, data, and asset scope category before treating any observation as a finding. |
-| [principle-research-before-asking](skills/principle-research-before-asking/SKILL.md) | Checks public vendor, FedRAMP, and NIST CMVP sources before asking the user for private facts. |
+| [principle-scope-before-controls](skills/principle-scope-before-controls/SKILL.md) | Establishes level, actual data flow, runtime capability, and 32 CFR § 170.19 category before treating any observation, provider, or tool as a finding. |
+| [principle-verify-each-layer](skills/principle-verify-each-layer/SKILL.md) | Keeps cloud/self-hosted authorization and cryptographic/FIPS duties anchored to the exact operator and layer that provide them. |
+| [principle-research-before-asking](skills/principle-research-before-asking/SKILL.md) | Checks NIST/32 CFR defined terms, offline CLI records, and public vendor, FedRAMP, ITAR/cloud, and NIST CMVP sources before asking for private facts. |
 | [principle-discover-existing-processes](skills/principle-discover-existing-processes/SKILL.md) | Surfaces and formalizes undocumented compliance routines instead of inventing new bureaucracy. |
+| [principle-minimize-documents](skills/principle-minimize-documents/SKILL.md) | Keeps CMMC documentation to the fewest living documents possible instead of splitting controls into per-family policies. |
 | [setup-poamslayer](skills/setup-poamslayer/SKILL.md) | Verifies the CLI and initializes a dedicated POAMSlayer workspace or wires an existing repo's instructions. |
 | [poamslayer-cli](skills/poamslayer-cli/SKILL.md) | Uses the local assessment CLI for discovery, scoping, evidence, findings and deliverables. |
 | [cmmc-boundary-diagram](skills/cmmc-boundary-diagram/SKILL.md) | Draws a color-coded CMMC Level 2 assessment boundary and network diagram in draw.io. Includes the five-category asset legend. |
 | [cui-marking-check](skills/cui-marking-check/SKILL.md) | Checks CUI markings against the recorded determination and routes corrections. |
 | [is-this-cui](skills/is-this-cui/SKILL.md) | Walks one item through a deterministic state table and records the decision or holding status. |
 | [export-control](skills/export-control/SKILL.md) | Applies ITAR and EAR judgment across classification ownership, DDTC registration, CUI boundaries, and unauthorized releases. |
-| [vulnerability-scanning](skills/vulnerability-scanning/SKILL.md) | Evaluates existing scanning coverage and manual options for uncovered devices. |
 | [poam-closeout](skills/poam-closeout/SKILL.md) | Checks Conditional Level 2 eligibility, deadlines, and retest evidence for POA&M closeout. |
-| [enclave-or-enterprise-decision](skills/enclave-or-enterprise-decision/SKILL.md) | Weighs enclave savings against the cost of running two systems based on who needs CUI and how they work. |
-| [remote-access-scoping](skills/remote-access-scoping/SKILL.md) | Identifies remote access paths through external networks, including Microsoft 365, VPNs and RMM tools. |
-| [esp-and-msp-scoping](skills/esp-and-msp-scoping/SKILL.md) | Places provider services in scope and verifies cloud evidence and shared responsibilities. |
-| [fips-crypto-scoping](skills/fips-crypto-scoping/SKILL.md) | Maps CUI encryption paths to validated modules and verifies deployed approved-mode evidence. |
-| [cui-collaboration-platform](skills/cui-collaboration-platform/SKILL.md) | Helps choose Microsoft 365 GCC, GCC High or Google Workspace for CUI. |
 
 The [CLI repository's skill directory](https://github.com/poamslayer/poamslayer-cli/tree/main/skills/poamslayer-cli) is the source of truth for `poamslayer-cli`. Make changes alongside the CLI, then refresh SKILL.md here and rerun validation. This repository carries a distribution copy.
 
@@ -73,22 +69,18 @@ skills/
   poamslayer/                  Entry point and router
   principle-lowest-friction-compliance/  Open-book, lowest-friction compliance principle
   principle-compliance-vs-security/      Compliance vs. security principle
-  principle-scope-before-controls/       Scope-before-controls principle
-  principle-research-before-asking/      Research public facts first principle
+  principle-scope-before-controls/       Scope-before-controls and runtime capability principle
+  principle-verify-each-layer/           Operator and cryptographic layer-boundary principle
+  principle-research-before-asking/      Definitions and public facts first principle
   principle-discover-existing-processes/ Discover existing processes principle
+  principle-minimize-documents/          Fewest living compliance documents principle
   setup-poamslayer/            Workspace initialization and repo instruction setup
   poamslayer-cli/              CLI operating manual
   cmmc-boundary-diagram/       Draw.io CMMC boundary diagram and asset legend
   cui-marking-check/           CUI marking and correction review
   is-this-cui/                 Decision table, Node.js runner and reference mirrors
   export-control/              ITAR and EAR judgment across classification, registration, and access
-  vulnerability-scanning/      Scanning coverage and tool selection
   poam-closeout/               POA&M eligibility and closure verification
-  remote-access-scoping/       Remote access paths
-  esp-and-msp-scoping/         Provider scope and responsibilities
-  fips-crypto-scoping/         CUI encryption and module validation
-  cui-collaboration-platform/  Email and file sharing for CUI
-  enclave-or-enterprise-decision/  CUI boundary comparison
 ```
 
 ## Validate locally
