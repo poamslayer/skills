@@ -18,7 +18,7 @@ Start with the assessment record for the specific information system and boundar
 Apply 32 CFR §§ 170.21(a)(2) and 170.24 to the assessed scope, using the documented objective results. All three conditions must hold for either Level 2 assessment type.
 
 1. Confirm a minimum score of 80% (88 of 110).
-2. Exclude any NOT MET requirement worth more than one point, except 3.13.11 when CUI is encrypted using non-FIPS-validated cryptography. Confirm the actual implementation and the 3-point deduction recorded as `cui_encryption: non_fips`. An unmet 3.13.11 with no encryption takes the 5-point deduction and is ineligible. Use [fips-crypto-scoping](../fips-crypto-scoping/SKILL.md) for module evidence.
+2. Exclude any NOT MET requirement worth more than one point, except 3.13.11 when CUI is encrypted using non-FIPS-validated cryptography. Confirm the actual implementation and the 3-point deduction recorded as `cui_encryption: non_fips`. An unmet 3.13.11 with no encryption takes the 5-point deduction and is ineligible. Use [principle-verify-each-layer](../principle-verify-each-layer/SKILL.md) for module evidence.
 3. Exclude 3.1.20, 3.1.22, 3.12.4, 3.10.3, 3.10.4, and 3.10.5 regardless of score.
 
 If any condition fails, record the blocking requirements and keep their remediation in the internal plan. Reconcile the CLI result with the applicable assessment record and confirm eligibility with the responsible assessor.
