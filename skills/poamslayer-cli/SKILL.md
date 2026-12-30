@@ -45,7 +45,7 @@ poamslayer search 'session lock'
 
 ## Read the catalog
 
-Before recommending an implementation, run `poamslayer requirements get <id>`. Use `objectives` to determine what must be demonstrated and `guidance` to find options. Examples are illustrative.
+Before recommending an implementation, run `poamslayer requirements get <id>`. Requirements and `objectives` are normative; all `guidance` (discussions, examples, assessment considerations) is informative, even when its prose says "must."
 
 ```bash
 poamslayer requirements get 3.1.1
