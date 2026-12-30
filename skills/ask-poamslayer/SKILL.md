@@ -10,7 +10,9 @@ description: >-
 
 # Ask POAMSlayer
 
-Infer what the user needs from their message and the conversation. Read the matching principles and specialist skills in full before answering. Those files own the details. Trust them when they disagree with this map.
+Read the matching principles and specialist skills in full. They take precedence over this map.
+
+In conversation, answer the question directly. Use what you’ve learned to recommend one next step and briefly explain why. If a missing fact could change your advice, ask the single most useful question. Stop there unless the user asks for more detail.
 
 Keep normative Level 2 requirements (32 CFR Part 170, NIST SP 800-171 Rev. 2, SP 800-171A) distinct from informative guidance and optional security upgrades.
 
@@ -42,6 +44,6 @@ Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../
 - `is-this-cui` determines whether information is CUI. `cui-marking-check` determines whether it is marked correctly.
 - `export-control` determines export restrictions. `is-this-cui` determines information status. Apply both when relevant.
 
-If a linked skill or the CLI is unavailable, say so and keep dependent conclusions provisional.
+Mention a missing source only when it limits the advice. Say what remains uncertain.
 
 For errors in these instructions, follow the [redacted feedback process](references/skill-feedback.md).
