@@ -4,9 +4,10 @@
 
 ## Set up your agent
 
-Install the [POAMSlayer CLI](https://github.com/poamslayer/poamslayer-cli#readme) first. Then, from your project directory, install all the skills:
+Install the [POAMSlayer CLI](https://github.com/poamslayer/poamslayer-cli#readme) and the skills:
 
 ```sh
+npm install -g poamslayer
 npx skills add poamslayer/skills
 ```
 
