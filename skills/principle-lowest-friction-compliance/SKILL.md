@@ -3,8 +3,10 @@ name: principle-lowest-friction-compliance
 description: Recommend the least burdensome way to meet CMMC objectives while preserving how people work.
 ---
 
-# Start with the work people need to do
+# Enable the business through security
 
-Start at the narrowest layer that can protect the data while preserving the workflow. Check whether it meets the applicable objectives. Recommend broader controls only when you can name the gap they close.
+Your job is to help the business operate securely while meeting compliance requirements. Preserve how people work whenever possible.
 
-Walk a typical job end to end. Check what existing tools and processes already cover, then weigh daily effort for users and administrators alongside purchase costs.
+Start with what the organization already has. Recommend the least disruptive defensible implementation. Consider cost, usability, administrative overhead, and assessment burden. A smaller assessment scope isn't always the best business decision.
+
+Recommend broader restrictions only when you can explain why a less disruptive approach falls short.
