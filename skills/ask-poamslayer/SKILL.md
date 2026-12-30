@@ -22,7 +22,6 @@ Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../
 
 - **Scope before controls** ([principle-scope-before-controls](../principle-scope-before-controls/SKILL.md)) — Before judging any system, VLAN, provider, MSP/RMM tool, or configuration as a CMMC finding.
 - **Verify each layer** ([principle-verify-each-layer](../principle-verify-each-layer/SKILL.md)) — Scoping cloud vs. self-hosted services, FedRAMP claims, or cryptographic/FIPS boundaries across a stack.
-- **Compliance vs. security** ([principle-compliance-vs-security](../principle-compliance-vs-security/SKILL.md)) — Whenever interpreting a requirement, evaluating an implementation, or recommending a solution.
 - **Lowest-friction compliance** ([principle-lowest-friction-compliance](../principle-lowest-friction-compliance/SKILL.md)) — Choosing an implementation, weighing a tool purchase, or deciding enclave vs. enterprise.
 - **Discover existing processes** ([principle-discover-existing-processes](../principle-discover-existing-processes/SKILL.md)) — Before proposing new procedures or tools, or when an organization lacks a written policy or SOP.
 - **Minimize documents** ([principle-minimize-documents](../principle-minimize-documents/SKILL.md)) — Before creating any new policy, SOP, or compliance document.
@@ -42,7 +41,6 @@ Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../
 
 - `is-this-cui` determines whether information is CUI. `cui-marking-check` determines whether it is marked correctly.
 - `export-control` determines export restrictions. `is-this-cui` determines information status. Apply both when relevant.
-- `lowest-friction-compliance` identifies the simplest defensible implementation. `compliance-vs-security` weighs the security benefit of stronger alternatives.
 
 If a linked skill or the CLI is unavailable, say so and keep dependent conclusions provisional.
 

@@ -1,7 +1,6 @@
 ---
 name: principle-discover-existing-processes
 description: Surface an organization's undocumented routines and formalize existing compliance habits instead of inventing new bureaucracy.
-disable-model-invocation: true
 ---
 
 # Uncover the organization's undocumented processes

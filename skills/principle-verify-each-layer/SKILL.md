@@ -1,7 +1,6 @@
 ---
 name: principle-verify-each-layer
 description: Apply when scoping cloud vs. self-hosted services, verifying FedRAMP or SOC 2 claims, or determining where FIPS-validated cryptography applies across a stack. Authorization and cryptographic duty stop at the exact layer and operator that provide them.
-disable-model-invocation: true
 ---
 
 # Verify each layer on its own terms

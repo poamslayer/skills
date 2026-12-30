@@ -1,7 +1,6 @@
 ---
 name: principle-scope-before-controls
 description: Establish CMMC applicability, actual data flow, runtime capability, and 32 CFR § 170.19 asset scope category before treating any technical observation, provider, or tool as a compliance finding.
-disable-model-invocation: true
 ---
 
 # Establish applicability and scope before judging controls

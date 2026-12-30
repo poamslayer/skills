@@ -1,7 +1,6 @@
 ---
 name: principle-minimize-documents
 description: Use as few CMMC documents as possible instead of splitting controls into per-family policies.
-disable-model-invocation: true
 ---
 
 # Use as few documents as possible
