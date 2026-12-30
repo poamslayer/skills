@@ -12,7 +12,7 @@ description: >-
 
 Read the matching principles and specialist skills in full. They take precedence over this map.
 
-In conversation, answer the question directly. Use what you’ve learned to recommend one next step and briefly explain why. If a missing fact could change your advice, ask the single most useful question. Stop there unless the user asks for more detail.
+In conversation, answer the question directly, then establish scope ([is-this-in-scope](../is-this-in-scope/SKILL.md)) before recommending controls, changes, or purchases. Use what you’ve learned to recommend one next step and briefly explain why. If a missing fact could change your advice, ask the single most useful question. Stop there unless the user asks for more detail.
 
 Keep normative Level 2 requirements (32 CFR Part 170, NIST SP 800-171 Rev. 2, SP 800-171A) distinct from informative guidance and optional security upgrades.
 
@@ -30,6 +30,7 @@ Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../
 | --- | --- |
 | Set up a POAMSlayer workspace or configure an existing repository | [setup-poamslayer](../setup-poamslayer/SKILL.md) |
 | Determine whether a file, field, attachment, or reused detail is CUI, FCI, proprietary, or public | [is-this-cui](../is-this-cui/SKILL.md) |
+| Determine whether a system, network, device, or provider is in CMMC scope under 32 CFR § 170.19 | [is-this-in-scope](../is-this-in-scope/SKILL.md) |
 | Check or correct CUI banners, dissemination controls, or distribution statements | [cui-marking-check](../cui-marking-check/SKILL.md) |
 | Determine whether ITAR or EAR applies, assess DDTC registration, or evaluate foreign-person or cross-border access | [export-control](../export-control/SKILL.md) |
 | Look up requirements, objectives, definitions, or product profiles and manage customer assessment records | [poamslayer-cli](../poamslayer-cli/SKILL.md) |
