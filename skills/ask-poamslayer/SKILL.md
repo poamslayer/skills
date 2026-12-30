@@ -1,14 +1,14 @@
 ---
-name: poamslayer
+name: ask-poamslayer
 description: >-
   Entry point for CMMC Level 1 or Level 2, NIST SP 800-171, DFARS, CUI vs FCI,
   ITAR or EAR, scoping, asset categorization, provider access, remote access,
-  Microsoft 365, Google Workspace, FIPS validation, SSPs and POA&M closeout. Use for
+  Microsoft 365, Google Workspace, FIPS validation and SSPs. Use for
   any CMMC or defense-contractor compliance question before jumping to control
   findings or remediation.
 ---
 
-# POAMSlayer
+# Ask POAMSlayer
 
 ## Precondition
 
@@ -48,6 +48,5 @@ Load the linked specialist for bounded workflows, legal regimes, or artifact pro
 | Apply ITAR or EAR judgment across classification, DDTC registration, CUI boundaries, and foreign-person or cross-border access | [export-control](../export-control/SKILL.md) | — |
 | Map CUI flows, categorize assets, check findings, look up definitions/scenarios, or draft an SSP and deliverables | [poamslayer-cli](../poamslayer-cli/SKILL.md) for scope guidance, workspace records, checks and rendering. | — |
 | Draw a CMMC network or boundary diagram or apply the asset color legend | [cmmc-boundary-diagram](../cmmc-boundary-diagram/SKILL.md) | — |
-| Check Conditional Level 2 eligibility or prepare formal POA&M closeout | [poam-closeout](../poam-closeout/SKILL.md) for deadlines, evidence and independent retest. | — |
 
 For errors in these instructions, follow the [redacted feedback process](references/skill-feedback.md).

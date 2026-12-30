@@ -25,7 +25,7 @@ Use this path only when the user explicitly points to an existing repository to 
 ```markdown
 ## POAMSlayer
 
-For CMMC, NIST SP 800-171, DFARS, CUI, or export-control work, start with the `poamslayer` skill and use the `poamslayer` CLI as the source of truth for scope rules, controls, objectives, definitions, and scenarios. Establish scope, data classification, and asset categorization before assessing controls or recommending remediation, and ask clarifying questions whenever missing facts would change the answer.
+For CMMC, NIST SP 800-171, DFARS, CUI, or export-control work, start with the `ask-poamslayer` skill and use the `poamslayer` CLI as the source of truth for scope rules, controls, objectives, definitions, and scenarios. Establish scope, data classification, and asset categorization before assessing controls or recommending remediation, and ask clarifying questions whenever missing facts would change the answer.
 ```
 
 Report the CLI version, the workspace or instruction files created or updated, and remind the user to open or restart their agent session in that directory so the instructions take effect.

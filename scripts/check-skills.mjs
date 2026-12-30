@@ -230,7 +230,7 @@ for (const { name } of folders) {
   check(relative(root, file), () => metadata(file));
 }
 
-const router = resolve(skills, "poamslayer/SKILL.md");
+const router = resolve(skills, "ask-poamslayer/SKILL.md");
 check(relative(root, router), () => {
   const routes = new Set();
   for (const href of markdownLinks(read(router))) {
