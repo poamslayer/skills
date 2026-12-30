@@ -4,11 +4,10 @@
 
 ## Set up your agent
 
-Install the [POAMSlayer CLI](https://github.com/poamslayer/poamslayer-cli#readme) first. Then, from your project directory, install all the skills using a GitHub account with access to this private repo.
+Install the [POAMSlayer CLI](https://github.com/poamslayer/poamslayer-cli#readme) first. Then, from your project directory, install all the skills:
 
 ```sh
-git clone https://github.com/poamslayer/skills.git "$HOME/poamslayer-skills"
-npx skills add "$HOME/poamslayer-skills"
+npx skills add poamslayer/skills
 ```
 
 Start with this prompt.
