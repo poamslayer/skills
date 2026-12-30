@@ -20,13 +20,9 @@ Keep normative Level 2 requirements (32 CFR Part 170, NIST SP 800-171 Rev. 2, SP
 
 Before starting work in an unconfigured workspace, run [`/setup-poamslayer`](../setup-poamslayer/SKILL.md). Skip setup for an already configured workspace or a standalone question.
 
-## Principles
+## Principle
 
-- **Scope before controls** ([principle-scope-before-controls](../principle-scope-before-controls/SKILL.md)) — Before judging any system, VLAN, provider, MSP/RMM tool, or configuration as a CMMC finding.
-- **Verify each layer** ([principle-verify-each-layer](../principle-verify-each-layer/SKILL.md)) — Scoping cloud vs. self-hosted services, FedRAMP claims, or cryptographic/FIPS boundaries across a stack.
-- **Lowest-friction compliance** ([principle-lowest-friction-compliance](../principle-lowest-friction-compliance/SKILL.md)) — Choosing an implementation, weighing a tool purchase, or deciding enclave vs. enterprise.
-- **Discover existing processes** ([principle-discover-existing-processes](../principle-discover-existing-processes/SKILL.md)) — Before proposing new procedures or tools, or when an organization lacks a written policy or SOP.
-- **Minimize documents** ([principle-minimize-documents](../principle-minimize-documents/SKILL.md)) — Before creating any new policy, SOP, or compliance document.
+- **Open-book compliance** ([principle-open-book-compliance](../principle-open-book-compliance/SKILL.md)) — Before judging any system, recommending controls or purchases, deciding scope/enclaves, or creating procedures and documents.
 
 ## Pick a skill
 

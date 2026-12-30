@@ -9,7 +9,7 @@ For legend-only requests, go directly to step 2 and skip the full network layout
 
 The CMMC Level 2 Scoping Guide requires a network diagram of the CMMC Assessment Scope for pre-assessment scoping discussions. It is a zone-based (trust-boundary) architecture diagram, suitable for the SSP or a C3PAO: nested labeled boundaries, every asset colored by its category using the legend in step 2, and every boundary crossing labeled with what it carries and how it is protected.
 
-Use the recorded category for each asset. Use [ask-poamslayer](../ask-poamslayer/SKILL.md) and `poamslayer scope guide` ([poamslayer-cli](../poamslayer-cli/SKILL.md)) to categorize an asset, [principle-scope-before-controls](../principle-scope-before-controls/SKILL.md) to place a provider, and `poamslayer scope guide` alongside `poamslayer findings list` to verify whether a segment is actually separated. For CUI data-flow diagrams derived from workspace `flows`, use `poamslayer render flows`.
+Use the recorded category for each asset. Use [ask-poamslayer](../ask-poamslayer/SKILL.md) and `poamslayer scope guide` ([poamslayer-cli](../poamslayer-cli/SKILL.md)) to categorize an asset, [principle-open-book-compliance](../principle-open-book-compliance/SKILL.md) to place a provider, and `poamslayer scope guide` alongside `poamslayer findings list` to verify whether a segment is actually separated. For CUI data-flow diagrams derived from workspace `flows`, use `poamslayer render flows`.
 
 ## Inputs
 
@@ -47,7 +47,7 @@ For example, use `fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;` for a CU
 
 If the operator supplies a different color scheme, use theirs, and keep purple meaning only CUI.
 
-The category on the box is the category in the record, never one inferred while drawing. The checks below catch a record that looks wrong. When one fails, draw the asset as recorded, mark the box with "⚠", and send the asset back to [ask-poamslayer](../ask-poamslayer/SKILL.md) / `poamslayer scope guide` (or [principle-scope-before-controls](../principle-scope-before-controls/SKILL.md) for a provider) through `scope/open-items.md`. Do not recolor it here.
+The category on the box is the category in the record, never one inferred while drawing. The checks below catch a record that looks wrong. When one fails, draw the asset as recorded, mark the box with "⚠", and send the asset back to [ask-poamslayer](../ask-poamslayer/SKILL.md) / `poamslayer scope guide` (or [principle-open-book-compliance](../principle-open-book-compliance/SKILL.md) for a provider) through `scope/open-items.md`. Do not recolor it here.
 
 - Endpoints, file, ERP, and CAM servers, printers and MFPs, and backup repositories holding CUI are usually CUI Assets.
 - The firewall, AD domain controllers, DNS, and certificate authority, identity, MDM, EDR, SIEM, RMM, vulnerability scanners, and admin or jump workstations are usually Security Protection Assets.
@@ -117,9 +117,9 @@ Extract:
 - `vpn ipsec phase1` and `phase2`, `user saml`, `user group`: VPN type, IdP (`login.microsoftonline.us` means GCC High), groups, crypto.
 - `log syslogd` and `log fortiguard`: where logs go. Each destination is an ESP or Security Protection Asset; check it is in the record.
 - `system dhcp server`: DNS servers that point to domain controllers mean on-prem AD exists.
-- `system fips-cc`: empty or disabled means the firewall is not in FIPS mode. Do not call that a failure here. Put it on `scope/open-items.md` for [principle-verify-each-layer](../principle-verify-each-layer/SKILL.md), which decides whether this device needs validated cryptography for 3.13.11 at all.
+- `system fips-cc`: empty or disabled means the firewall is not in FIPS mode. Do not call that a failure here. Put it on `scope/open-items.md` for [principle-open-book-compliance](../principle-open-book-compliance/SKILL.md), which decides whether this device needs validated cryptography for 3.13.11 at all.
 
-Any host, segment, or provider the config reveals that the record does not hold goes on `scope/open-items.md` for asset categorization ([ask-poamslayer](../ask-poamslayer/SKILL.md) / `poamslayer scope guide`) or [principle-scope-before-controls](../principle-scope-before-controls/SKILL.md). Draw it with a "⚠ not in the record" note until it is placed.
+Any host, segment, or provider the config reveals that the record does not hold goes on `scope/open-items.md` for asset categorization ([ask-poamslayer](../ask-poamslayer/SKILL.md) / `poamslayer scope guide`) or [principle-open-book-compliance](../principle-open-book-compliance/SKILL.md). Draw it with a "⚠ not in the record" note until it is placed.
 
 ### 5. Build
 
@@ -144,7 +144,7 @@ Then reply to the operator. Keep it short; the diagram is visible, so do not des
 2. **Assumptions to confirm**: each guess made while drawing (segment purpose, join type, collector role, any box drawn ahead of the record).
 3. **Findings that will matter in an assessment**: numbered, most important first. For example:
    - Exposed secrets.
-   - A firewall not in FIPS mode, sent to [principle-verify-each-layer](../principle-verify-each-layer/SKILL.md).
+   - A firewall not in FIPS mode, sent to [principle-open-book-compliance](../principle-open-book-compliance/SKILL.md).
    - Segments that cannot be out of scope.
    - Broad or leftover rules.
    - IoT devices in CUI VLANs.
